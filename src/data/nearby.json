@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "yarumos",
+    "guidePage": 11,
+    "address": "Calle 61B #15A-01",
+    "name": {
+      "es": "Ecoparque Los Yarumos",
+      "en": "Los Yarumos Ecopark",
+      "zh": "亚鲁莫斯生态公园"
+    },
+    "intro": {
+      "es": "El bosque andino del este tiene senderos y miradores. Sube primero al mirador para buscar el Nevado del Ruiz detrás de los tejados.",
+      "en": "This eastern Andean forest has trails and overlooks. Start at an overlook and look for Nevado del Ruiz beyond the rooftops.",
+      "zh": "东部安第斯林地有步道和观景台。先登观景台，越过城市屋顶寻找鲁伊斯雪山。"
+    },
+    "route": 0
+  },
+  {
+    "slug": "alcazares-arenillo",
+    "guidePage": 12,
+    "address": "Barrios Alcázares, Arenillo y La Francia",
+    "name": {
+      "es": "Ecoparque Alcázares Arenillo",
+      "en": "Alcázares Arenillo Ecopark",
+      "zh": "阿尔卡萨雷斯—阿雷尼约生态公园"
+    },
+    "intro": {
+      "es": "En la ladera occidental se alternan guaduales, vivero y senderos. Haz pausas donde se abre el bosque para escuchar aves.",
+      "en": "Bamboo groves, a nursery and trails share this western slope. Pause at openings in the forest to listen for birds.",
+      "zh": "城市西坡上分布着瓜杜阿竹林、苗圃与步道。走到林间开阔处时停下来听鸟鸣。"
+    },
+    "route": 0
+  },
+  {
+    "slug": "parque-del-agua",
+    "guidePage": 14,
+    "address": "Carrera 23, calles 12–14",
+    "name": {
+      "es": "Parque del Agua",
+      "en": "Water Park",
+      "zh": "水之公园"
+    },
+    "intro": {
+      "es": "El parque en forma de gota reúne fuentes y caminos peatonales. Recorre primero el perímetro y cruza luego hacia las fuentes.",
+      "en": "The drop-shaped park brings together fountains and pedestrian paths. Walk the perimeter before crossing toward the fountains.",
+      "zh": "水滴形公园串起喷泉和人行步道。先绕外缘走一圈，再穿向喷泉区域。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "recinto-del-pensamiento",
+    "guidePage": 14,
+    "address": "Km 11, vía al Magdalena",
+    "name": {
+      "es": "Recinto del Pensamiento",
+      "en": "Recinto del Pensamiento Reserve",
+      "zh": "思想园自然保护区"
+    },
+    "intro": {
+      "es": "En este bosque de niebla, el Pabellón Zeri muestra cómo Simón Vélez aprovechó la guadua para soportar una gran cubierta. Combina el pabellón con un tramo de sendero.",
+      "en": "In this cloud forest, the Zeri Pavilion shows how Simón Vélez used guadua bamboo to carry a broad roof. Pair the pavilion with a stretch of trail.",
+      "zh": "在这片云雾林里，泽里馆展示了西蒙·贝莱斯如何用瓜杜阿竹撑起大跨度屋顶。参观竹构馆后可接着走一段林间步道。"
+    },
+    "route": 0
+  },
+  {
+    "slug": "rio-blanco",
+    "guidePage": 15,
+    "address": "Av. Kevin Ángel #59-181",
+    "name": {
+      "es": "Reserva Natural Río Blanco",
+      "en": "Río Blanco Nature Reserve",
+      "zh": "里奥布兰科自然保护区"
+    },
+    "intro": {
+      "es": "El bosque protege agua y hábitat de aves. Reserva antes de salir y confirma el punto de encuentro. En el Robledal, alterna la marcha con pausas de escucha.",
+      "en": "The forest protects a watershed and bird habitat. Book before setting out and confirm the meeting point. On the Robledal trail, alternate walking with listening stops.",
+      "zh": "森林保护着水源和鸟类栖息地。出发前预约并确认集合点，在橡树林步道上走一段、停一段，留时间听鸟鸣。"
+    },
+    "route": 0
+  },
+  {
+    "slug": "torre-de-chipre",
+    "guidePage": 16,
+    "address": "Av. 12 de Octubre, carreras 9C–11",
+    "name": {
+      "es": "Torre de Chipre y Parque Observatorio",
+      "en": "Chipre Tower and Observatory Park",
+      "zh": "奇普雷观景塔与观景公园"
+    },
+    "intro": {
+      "es": "El paseo del parque lleva a la torre panorámica. Recorre la terraza baja antes de decidir si subes a la torre de pago.",
+      "en": "The park promenade leads to the panoramic tower. Walk the lower terrace before deciding whether to pay for the tower climb.",
+      "zh": "公园步道通往全景塔。先走完下层平台，再决定是否买票登塔。"
+    },
+    "route": 1
+  },
+  {
+    "slug": "parque-de-la-mujer",
+    "guidePage": 17,
+    "address": "Carrera 23 con Calle 48",
+    "name": {
+      "es": "Parque de la Mujer Luz Marina Zuluaga",
+      "en": "Luz Marina Zuluaga Women’s Park",
+      "zh": "卢斯·玛丽娜·苏卢阿加女性公园"
+    },
+    "intro": {
+      "es": "El antiguo Parque de los Enamorados fue rebautizado en 2016 por la primera colombiana coronada Miss Universo. Recorre sus plazoletas y zonas verdes.",
+      "en": "The former Lovers’ Park was renamed in 2016 for Colombia’s first Miss Universe. Walk through its plazas and greenery.",
+      "zh": "昔日的恋人公园于 2016 年更名，纪念哥伦比亚首位环球小姐。可沿小广场和绿地走一圈。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "parque-ernesto-gutierrez",
+    "guidePage": 18,
+    "address": "Carreras 21–22, calles 30–31",
+    "name": {
+      "es": "Parque Ernesto Gutiérrez",
+      "en": "Ernesto Gutiérrez Park",
+      "zh": "埃内斯托·古铁雷斯公园"
+    },
+    "intro": {
+      "es": "El parque honra al médico y exalcalde Ernesto Gutiérrez Arango. Desde el borde superior se entiende la forma semicircular del escenario de las retretas.",
+      "en": "The park honours physician and former mayor Ernesto Gutiérrez Arango. The upper edge gives a clear view of the semicircular bandstand area.",
+      "zh": "公园纪念医生兼前市长埃内斯托·古铁雷斯·阿兰戈。从上沿可以看清乐队演出区的半圆形布局。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "mirador-de-niza",
+    "guidePage": 20,
+    "address": "Barrio Milán",
+    "name": {
+      "es": "Mirador de Niza",
+      "en": "Niza Lookout",
+      "zh": "尼萨观景塔"
+    },
+    "intro": {
+      "es": "La torre de Milán se alcanza por unos 80 escalones. Arriba, alterna las vistas de los tejados y de las laderas del valle.",
+      "en": "About 80 steps lead up the Milán tower. At the top, alternate views of the rooftops and valley slopes.",
+      "zh": "米兰街区的观景塔约有 80 级台阶。登顶后既能看城区屋顶，也能看山谷对岸的坡地。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "monumento-colonizadores",
+    "guidePage": 23,
+    "address": "Av. 12 de Octubre, Chipre",
+    "name": {
+      "es": "Monumento a los Colonizadores",
+      "en": "Monument to the Settlers",
+      "zh": "拓殖者纪念碑"
+    },
+    "intro": {
+      "es": "Luis Guillermo Vallejo Vargas narró la fundación de Manizales con dos conjuntos de bronce. Mira las figuras primero y luego gira hacia la ladera occidental.",
+      "en": "Luis Guillermo Vallejo Vargas told the story of the city’s founding in two bronze groups. Look at the figures first, then turn toward the western slope.",
+      "zh": "路易斯·吉列尔莫·巴列霍·巴尔加斯用两组青铜雕像讲述建城故事。先看人物群像，再转向城市西坡。"
+    },
+    "route": 1
+  },
+  {
+    "slug": "parque-la-enea",
+    "guidePage": 36,
+    "address": "Barrio La Enea",
+    "name": {
+      "es": "Parque de La Enea y El Sembrador",
+      "en": "La Enea Park and The Sower",
+      "zh": "拉埃内亚公园与播种者雕像"
+    },
+    "intro": {
+      "es": "El bronce de Jhon Jairo Loaiza lleva al parque la historia del trabajo cafetero. Mira la postura del campesino desde dos lados antes de seguir a San Pío X.",
+      "en": "Jhon Jairo Loaiza’s bronze brings the story of coffee farming to the park. Study the farmer’s posture from two sides before continuing to San Pío X Chapel.",
+      "zh": "约翰·海罗·洛艾萨的青铜雕像讲述咖啡农事。先从两个方向看农人的姿势，再走到圣庇护十世小堂。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "palacio-gobernacion",
+    "guidePage": 39,
+    "address": "Carrera 21, calles 22–23",
+    "name": {
+      "es": "Palacio de la Gobernación de Caldas",
+      "en": "Caldas Government Palace",
+      "zh": "卡尔达斯省政府宫"
+    },
+    "intro": {
+      "es": "El palacio republicano combina relieves de aire morisco con columnas clásicas. Desde Plaza Bolívar se aprecia la distribución completa de la fachada.",
+      "en": "The Republican-era palace mixes Moorish-inspired reliefs with classical columns. Bolívar Square gives a full view of the façade.",
+      "zh": "这座共和时期宫殿兼有摩尔风格浮雕和古典立柱。从玻利瓦尔广场可以看全立面的布局。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "edificio-sanz",
+    "guidePage": 40,
+    "address": "Carrera 23 con Calle 22",
+    "name": {
+      "es": "Edificio Sanz",
+      "en": "Sanz Building",
+      "zh": "桑斯大楼"
+    },
+    "intro": {
+      "es": "Mercurio y Minerva coronan la esquina achaflanada. Busca las figuras desde la acera opuesta y compara el remate con los balcones inferiores.",
+      "en": "Mercury and Minerva crown the chamfered corner. Find the statues from the opposite pavement and compare the ornament with the balconies below.",
+      "zh": "墨丘利和密涅瓦立在切角顶部。从对面人行道找两尊雕像，再比较顶部装饰与下方阳台。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "palacio-arzobispal",
+    "guidePage": 41,
+    "address": "Carrera 23 #19-22",
+    "name": {
+      "es": "Palacio Arzobispal",
+      "en": "Archbishop’s Palace",
+      "zh": "总主教宫"
+    },
+    "intro": {
+      "es": "Giovanni Buscaglione diseñó dos fachadas principales con frisos y relieves. Rodea la esquina por la acera para apreciar ambas.",
+      "en": "Giovanni Buscaglione designed two main façades with friezes and reliefs. Round the corner on the pavement to see both.",
+      "zh": "乔万尼·布斯卡廖内设计了两个带饰带和浮雕的主要立面。沿人行道绕过街角就能看全两侧。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "catedral-manizales",
+    "guidePage": 42,
+    "address": "Carrera 22 #22-12",
+    "name": {
+      "es": "Catedral de Manizales y Corredor Polaco",
+      "en": "Manizales Cathedral and Polish Corridor",
+      "zh": "马尼萨莱斯主教座堂与波兰回廊"
+    },
+    "intro": {
+      "es": "La planta de cruz griega se entiende desde el interior. Mira los vitrales entre oficios y pregunta por la subida guiada a la torre central.",
+      "en": "The Greek-cross plan is easiest to read from inside. See the stained glass between services and ask about the guided climb to the central tower.",
+      "zh": "走进教堂更容易看清希腊十字形平面。弥撒间隙可看彩窗，也可咨询中央塔的导览登塔。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "plaza-bolivar",
+    "guidePage": 43,
+    "address": "Carrera 22, calles 21–22",
+    "name": {
+      "es": "Plaza de Bolívar",
+      "en": "Bolívar Square",
+      "zh": "玻利瓦尔广场"
+    },
+    "intro": {
+      "es": "El Bolívar Cóndor se alza entre la Catedral y la Gobernación. Cruza la plaza en diagonal y vuelve la vista hacia la escultura para encuadrar el conjunto.",
+      "en": "The Bolívar Condor stands between the cathedral and government palace. Cross diagonally and turn back toward the sculpture to frame the ensemble.",
+      "zh": "《秃鹰玻利瓦尔》立在主教座堂与省政府宫之间。沿广场对角线穿过后回望，可以把雕塑和两座建筑一同纳入画面。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "estacion-ferrocarril",
+    "guidePage": 44,
+    "address": "Universidad Autónoma de Manizales",
+    "name": {
+      "es": "Antigua Estación del Ferrocarril",
+      "en": "Old Caldas Railway Station",
+      "zh": "卡尔达斯旧火车站"
+    },
+    "intro": {
+      "es": "Hoy sede universitaria, la estación conserva la larga fachada de la terminal del Ferrocarril de Caldas. Mira el cuerpo central desde el acceso exterior.",
+      "en": "Now part of a university, the station retains the long façade of the Caldas Railway terminal. See the central block from the exterior approach.",
+      "zh": "旧火车站现在是大学校舍，保有当年卡尔达斯铁路终点站的长立面。从外部入口看中央体块。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "escuela-juan-xxiii",
+    "guidePage": 44,
+    "address": "Carrera 23 #34-35",
+    "name": {
+      "es": "Concentración Escolar Juan XXIII",
+      "en": "Historic Juan XXIII School",
+      "zh": "若望二十三世旧校舍"
+    },
+    "intro": {
+      "es": "La gran estructura de bahareque se adapta a la pendiente urbana. Desde la vía pública, sigue el ritmo de las ventanas y busca el reloj del frontón.",
+      "en": "The large bahareque structure adapts to the steep urban site. From the public street, follow the rhythm of its windows and find the pediment clock.",
+      "zh": "大型巴哈雷克构造顺应城市坡地。从公共道路观察窗户的排列，再找山花上的钟。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "estacion-antigua-cable",
+    "guidePage": 45,
+    "address": "Av. Santander con Calle 65",
+    "name": {
+      "es": "Antigua Estación del Cable Aéreo",
+      "en": "Old Aerial Cable Station",
+      "zh": "旧货运索道站"
+    },
+    "intro": {
+      "es": "La antigua estación conserva corredores de madera y una cubierta de teja sostenida por cerchas. Desde Avenida Santander compara la estación y las ampliaciones universitarias.",
+      "en": "The old station retains timber galleries and a tiled roof supported by trusses. From Avenida Santander compare the station with the university additions.",
+      "zh": "旧站保留木回廊和由桁架支撑的瓦屋顶。站在桑坦德大道一侧，可以对照历史站房与大学扩建部分。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "torre-herveo",
+    "guidePage": 46,
+    "address": "Parque Antonio Nariño, Av. Santander con Calle 65",
+    "name": {
+      "es": "Torre de Herveo",
+      "en": "Herveo Tower",
+      "zh": "埃尔韦奥索道塔"
+    },
+    "intro": {
+      "es": "La torre de madera recuerda el cable entre Mariquita y Manizales. Rodéala desde el parque para ver cómo las diagonales arriostran la estructura.",
+      "en": "This timber tower recalls the Mariquita–Manizales cableway. Walk around it from the park to see how the diagonal braces stiffen the structure.",
+      "zh": "木塔纪念曾连接马里基塔与马尼萨莱斯的索道。沿公园侧绕塔一圈，观察斜撑如何稳固结构。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "palacio-bellas-artes",
+    "guidePage": 46,
+    "address": "Carrera 21 #13-02",
+    "name": {
+      "es": "Palacio de Bellas Artes",
+      "en": "Palace of Fine Arts",
+      "zh": "美术宫"
+    },
+    "intro": {
+      "es": "El volumen recuerda la proa de un barco. Mira el torreón sobre el vestíbulo y cómo las curvas art déco se cruzan con las bandas horizontales.",
+      "en": "The building suggests a ship’s bow. Find the tower over the entrance hall and see how Art Deco curves meet horizontal bands.",
+      "zh": "建筑轮廓像船头。找入口大厅上方的塔楼，再看装饰艺术风格的曲线如何与横向线条交会。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "teatro-los-fundadores",
+    "guidePage": 68,
+    "address": "Carrera 22 con Calle 33",
+    "name": {
+      "es": "Teatro Los Fundadores",
+      "en": "Los Fundadores Theatre",
+      "zh": "创始人剧院"
+    },
+    "intro": {
+      "es": "El complejo reúne salas de espectáculos y convenciones. Confirma la sala de tu función y deja tiempo para el parque conmemorativo frente al teatro.",
+      "en": "The complex has performance and convention halls. Check which hall hosts your event and allow time for the memorial park opposite.",
+      "zh": "场馆集演出厅与会议厅于一体。先确认活动所在的厅，再留时间逛剧院对面的纪念公园。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "santuario-fatima",
+    "guidePage": 49,
+    "address": "Calle 65 #32-04",
+    "name": {
+      "es": "Santuario de Nuestra Señora de Fátima",
+      "en": "Our Lady of Fátima Sanctuary",
+      "zh": "法蒂玛圣母朝圣堂"
+    },
+    "intro": {
+      "es": "El templo surgió de un proyecto comunitario. Desde el atrio sigue la aguja hasta la figura de Romano Vio y busca los mosaicos si el templo está abierto.",
+      "en": "The sanctuary grew from a community project. Follow the spire to Romano Vio’s figure from the forecourt and look for the mosaics if the church is open.",
+      "zh": "教堂源于社区建设计划。从前庭顺着尖塔找到罗马诺·维奥创作的塑像，开放时可入内看马赛克。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "iglesia-rosario-chipre",
+    "guidePage": 50,
+    "address": "Calle 10 #12-48, Chipre",
+    "name": {
+      "es": "Iglesia de Nuestra Señora del Rosario de Chipre",
+      "en": "Our Lady of the Rosary Church, Chipre",
+      "zh": "奇普雷玫瑰圣母堂"
+    },
+    "intro": {
+      "es": "La parroquia recrea la antigua catedral perdida en el incendio de 1926. Mira las torres desde la Calle 10 antes de caminar hacia los miradores.",
+      "en": "The parish church recreates the old cathedral lost in the 1926 fire. See the towers from Calle 10 before walking toward the overlooks.",
+      "zh": "堂区教堂复现了在 1926 年火灾中焚毁的旧主教座堂。先从 10 街看塔楼，再走往奇普雷的观景点。"
+    },
+    "route": 1
+  },
+  {
+    "slug": "plaza-de-toros",
+    "guidePage": 51,
+    "address": "Avenida Centenario",
+    "name": {
+      "es": "Plaza de Toros de Manizales",
+      "en": "Manizales Bullring",
+      "zh": "马尼萨莱斯斗牛场"
+    },
+    "intro": {
+      "es": "La plaza de mediados del siglo XX toma referencias de Córdoba. Busca los arcos de medio punto y consulta el calendario para acceder a las gradas durante un evento.",
+      "en": "The mid-twentieth-century arena draws on Córdoba. Look for its rounded arches and check the calendar for an event with access to the seating bowl.",
+      "zh": "这座 20 世纪中叶场馆参考科尔多瓦的建筑。可先看连续的半圆拱，想进内部看台时可查活动日历。"
+    },
+    "route": 1
+  },
+  {
+    "slug": "plaza-de-mercado",
+    "guidePage": 52,
+    "address": "Sector Galerías",
+    "name": {
+      "es": "Plaza de Mercado de Manizales",
+      "en": "Manizales Public Market",
+      "zh": "马尼萨莱斯公共市场"
+    },
+    "intro": {
+      "es": "Cuatro pabellones se encuentran bajo la cubierta central de cerchas metálicas. Empieza por un pabellón de alimentos y usa el cruce central para orientarte.",
+      "en": "Four pavilions meet under the central roof of metal trusses. Start in one food hall and use the central crossing to get your bearings.",
+      "zh": "四座馆在金属桁架支撑的中央屋顶下相接。先逛一个食品馆，再在中央交汇点确认方向。"
+    },
+    "route": 3
+  },
+  {
+    "slug": "parque-caldas",
+    "guidePage": 52,
+    "address": "Carreras 21–22, calles 29–30",
+    "name": {
+      "es": "Parque Caldas",
+      "en": "Caldas Park",
+      "zh": "卡尔达斯公园"
+    },
+    "intro": {
+      "es": "El antiguo Parque de Sucre pasó a llamarse Caldas al instalarse la estatua del sabio en 1911. Busca el monumento entre el arbolado antes de seguir hacia Ernesto Gutiérrez.",
+      "en": "The former Sucre Park was renamed after the scholar’s statue was installed in 1911. Find the monument among the trees before continuing to Ernesto Gutiérrez Park.",
+      "zh": "昔日的苏克雷公园在 1911 年立起学者卡尔达斯雕像后更名。先到树间找雕像，再走往埃内斯托·古铁雷斯公园。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "parque-los-fundadores",
+    "guidePage": 53,
+    "address": "Carrera 23, calles 31–33",
+    "name": {
+      "es": "Parque Los Fundadores",
+      "en": "Los Fundadores Park",
+      "zh": "创始人公园"
+    },
+    "intro": {
+      "es": "La antigua Plaza de los Niños abrió en 1918. Recorre las columnas revestidas en mármol negro antes de cruzar hacia el teatro.",
+      "en": "The former Children’s Square opened in 1918. Walk along the black marble-clad columns before crossing toward the theatre.",
+      "zh": "这里原称儿童广场，1918 年开放。先沿黑色大理石包覆的纪念柱走一段，再过街去剧院。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "parque-cristo-rey",
+    "guidePage": 54,
+    "address": "Junto a la Iglesia Cristo Rey",
+    "name": {
+      "es": "Parque Cristo Rey (Las Araucarias)",
+      "en": "Cristo Rey Park (Las Araucarias)",
+      "zh": "基督君王公园（南洋杉公园）"
+    },
+    "intro": {
+      "es": "El parque homenajea a Marcelino Champagnat, fundador de los maristas. Desde el tramo adoquinado junto a las araucarias, sigue la vista hacia la fuente.",
+      "en": "The park honours Marcelino Champagnat, founder of the Marist Brothers. From the paved stretch beside the araucarias, follow the view toward the fountain.",
+      "zh": "公园纪念圣母小昆仲会创办人马塞利诺·尚帕尼亚。从南洋杉旁的铺地向喷泉望去，可以看清步行空间的展开。"
+    },
+    "route": 4
+  },
+  {
+    "slug": "museo-universidad-caldas",
+    "guidePage": 56,
+    "address": "Centro Cultural Rogelio Salmona, Carrera 28C #66A",
+    "name": {
+      "es": "Museo Universidad de Caldas (MUC)",
+      "en": "Universidad de Caldas Museum (MUC)",
+      "zh": "卡尔达斯大学博物馆"
+    },
+    "intro": {
+      "es": "El museo reúne arqueología, historia natural y arte. Entra por el Centro Cultural Rogelio Salmona y elige la primera sala según la exposición del día.",
+      "en": "The museum brings together archaeology, natural history and art. Enter through the Rogelio Salmona Cultural Centre and pick the first gallery based on the current exhibitions.",
+      "zh": "博物馆结合考古、自然史和艺术。从罗赫略·萨尔莫纳文化中心进入，按当期展览挑一间展厅先看。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "museo-samoga",
+    "guidePage": 58,
+    "address": "Frente al Estadio Palogrande",
+    "name": {
+      "es": "Museo Samoga y Observatorio Astronómico",
+      "en": "Samoga Museum and Astronomical Observatory",
+      "zh": "萨莫加科学馆与天文台"
+    },
+    "intro": {
+      "es": "El museo universitario invita a experimentar con física, percepción y juegos. Combina los módulos con una sesión del observatorio del mismo complejo si hay programación.",
+      "en": "The university museum explores physics, perception and games through hands-on exhibits. Pair them with an observatory session in the same complex when one is scheduled.",
+      "zh": "大学科学馆可动手体验物理、感知与游戏。当天有天文台场次时，可以和同一场馆内的互动展项一起安排。"
+    },
+    "route": 2
+  },
+  {
+    "slug": "banco-republica-centro-cultural",
+    "guidePage": 58,
+    "address": "Carrera 23 #23-06",
+    "name": {
+      "es": "Centro Cultural del Banco de la República",
+      "en": "Banco de la República Cultural Centre",
+      "zh": "哥伦比亚共和国银行文化中心"
+    },
+    "intro": {
+      "es": "La sede combina biblioteca, exposiciones y conciertos. Consulta la agenda y deja tiempo para la sala de lectura o una muestra cerca de Plaza Bolívar.",
+      "en": "The centre combines a library, exhibitions and concerts. Check the programme and allow time for the reading room or an exhibition near Bolívar Square.",
+      "zh": "文化中心集图书馆、展览和音乐会于一处。查好活动安排后，可从玻利瓦尔广场步行过去看展或去阅览室。"
+    },
+    "route": 3
+  }
+]
