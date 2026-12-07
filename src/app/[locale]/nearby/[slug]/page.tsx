@@ -7,8 +7,9 @@ import Footer from '@/components/Footer';
 import { contentWidth, guideHeading, NearbyLinks } from '@/components/Nearby';
 import type { Locale } from '@/i18n/routing';
 import { getBaseUrl } from '@/lib/env';
-import { copy, excursionCopy, excursions, guideFaq, guideUrl, nearbyAlternates, placeDirections, placeMap, places, routeNotes, visitorDetails } from '@/lib/nearby';
+import { copy, corridorVisitorSource, excursionCopy, excursions, guideFaq, guideUrl, nearbyAlternates, placeDirections, placeMap, places, routeNotes, visitorDetails } from '@/lib/nearby';
 
+import { planLabels, visitorPlans, visitProfile } from '@/lib/nearby-planning';
 import { additionalPhotoSlugs, confirmedManagement, editorialByPlace, editorialCopy } from '@/lib/nearby-editorial';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -42,6 +43,10 @@ export default async function PlacePage({ params }: Props) {
   const directions = placeDirections(place);
   const edit = editorialByPlace[slug][locale];
   const section = editorialCopy[locale];
+  const labels = planLabels[locale];
+  const plan = visitorPlans[slug];
+  const localPlan = plan.text[locale];
+  const profile = visitProfile(plan, locale);
   const photo = `/nearby/${slug}.webp`;
   const guidePage = `${guideUrl}#page=${place.guidePage}`;
   const details = visitorDetails[slug];
@@ -53,6 +58,16 @@ export default async function PlacePage({ params }: Props) {
   const manager = management?.name ?? excursion?.operator ?? details?.operator;
   const managementLabel = section[management?.role ?? 'operator'];
   const sourceLabel = excursion ? excursionText.source : t.guide;
+  const infoLink = slug === 'catedral-manizales' ? corridorVisitorSource : excursion?.booking ??
+    (plan.kind === 'church' || plan.kind === 'venue' ? management?.source : undefined) ?? source;
+  const hoursText = details?.hours?.[locale] ?? ({
+    church: labels.churchHours,
+    venue: labels.eventHours,
+    square: labels.publicHours,
+    exterior: labels.publicHours,
+    thermal: labels.dayVisit,
+  } as Partial<Record<typeof plan.kind, string>>)[plan.kind] ?? labels.schedule;
+  const priceText = details?.cost?.[locale] ?? profile.access;
   const photoSource = place.guidePage ? guidePage : source;
   const photoCredit = slug === 'brisas-kumanday' ? 'Magda Ximena Acevedo · Parques Nacionales Naturales de Colombia' :
     slug === 'hacienda-venecia' ? 'Hacienda Venecia' : t.photos;
@@ -64,6 +79,8 @@ export default async function PlacePage({ params }: Props) {
   ).slice(0, 3);
   const facts = [
     [t.address, place.address],
+    [labels.type, profile.name],
+    [labels.duration, `${plan.minutes} ${labels.minutes}`],
     [t.place, `${location}, Caldas`],
     [managementLabel, management?.role === 'origin' ? undefined : manager],
     [t.hours, details?.hours?.[locale]],
@@ -110,13 +127,19 @@ export default async function PlacePage({ params }: Props) {
           <div className={`${contentWidth} space-y-4 pt-28 pb-14`}>
             <Link href={`/${locale}/nearby`} className="underline">{t.nearby}</Link>
             <h1 className={guideHeading}>{placeName}</h1>
+            <p className="text-xl font-medium">{profile.name}</p>
             <p>{place.address} · {location}, Caldas</p>
             {details?.hours && <p>{details.hours[locale]}</p>}
+            <a href={map} className="block w-fit underline">{t.readReviews}</a>
             <a className="inline-block rounded-lg bg-white px-4 py-2 font-semibold text-nature-900" href={map}>{t.map}</a>
           </div>
         </div>
         <div className={`${contentWidth} grid gap-8 py-10 lg:grid-cols-[2fr_1fr]`}>
           <article className="space-y-8">
+            <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.explore}</h2>
+              <p className="text-lg leading-relaxed">{place.intro[locale]}</p>
+            </section>
             <section className="space-y-3 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
               <h2 className="font-display text-2xl font-semibold">{section.about}</h2>
               {manager && (
@@ -126,11 +149,11 @@ export default async function PlacePage({ params }: Props) {
                   <a href={management?.source ?? source} className="inline-block underline">{section.managementSource}</a>
                 </div>
               )}
-              <p className="leading-relaxed">{edit.background}</p>
             </section>
             <section className="space-y-2">
-              <h2 className="font-display text-2xl font-semibold">{section.observe}</h2>
-              <p className="text-lg leading-relaxed">{place.intro[locale]}</p>
+              <h2 className="font-display text-2xl font-semibold">{labels.plan}</h2>
+              <p>{localPlan.plan}</p>
+              <p>{labels.duration} · {plan.minutes} {labels.minutes}</p>
             </section>
             <section>
               <h2 className="mb-4 font-display text-2xl font-semibold">{t.info}</h2>
@@ -145,10 +168,25 @@ export default async function PlacePage({ params }: Props) {
               {excursion && <p className="mt-3"><a href={excursion.booking} className="font-semibold underline">{excursionText.booking}</a></p>}
             </section>
             <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{t.hours}</h2>
+              <p>{hoursText}</p>
+              <a href={infoLink} className="inline-block underline">{labels.book}</a>
+            </section>
+            <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.access}</h2>
+              <p>{priceText}</p>
+              {excursion && <a href={excursion.booking} className="inline-block underline">{excursionText.booking}</a>}
+              {slug === 'catedral-manizales' && <a href={infoLink} className="inline-block underline">VisitManizales</a>}
+            </section>
+            <section className="space-y-2">
               <h2 className="font-display text-2xl font-semibold">{t.transport}</h2>
               <p>{routeNotes[locale][place.route]}</p>
               <p>{t.addressTip}</p>
               <a href={directions} className="inline-block underline">{section.directions}</a>
+            </section>
+            <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.appeal}</h2>
+              <p className="leading-relaxed">{edit.background}</p>
             </section>
             <section className="space-y-3">
               <h2 className="font-display text-2xl font-semibold">{section.walk}</h2>
@@ -156,23 +194,43 @@ export default async function PlacePage({ params }: Props) {
                 {excursion ? excursion.steps[locale].map((step) => <li key={step}>{step}</li>) : (
                   <>
                     <li>{section.arrive} · <a href={directions} className="underline">{place.address}</a></li>
-                    <li>{section.pause} <a href="#photo-spots" className="underline">{section.photo}</a></li>
+                    <li>{localPlan.plan} <a href="#photo-spots" className="underline">{section.photo}</a></li>
                     <li>{section.finish} {related[0] && <Link className="underline" href={`/${locale}/nearby/${related[0].slug}`}>{related[0].name[locale]}</Link>}</li>
                   </>
                 )}
               </ol>
+            </section>
+            <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.rules}</h2>
+              <p>{profile.rules}</p>
             </section>
             <section id="photo-spots" className="scroll-mt-20 space-y-2">
               <h2 className="font-display text-2xl font-semibold">{section.photo}</h2>
               <p>{edit.photo}</p>
             </section>
             <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.stay}</h2>
+              <p>{profile.stay}</p>
+            </section>
+            <section className="space-y-2">
               <h2 className="font-display text-2xl font-semibold">{t.reviews}</h2>
               <a href={map} className="inline-block underline">{t.readReviews}</a>
+            </section>
+            <section className="space-y-2">
+              <h2 className="font-display text-2xl font-semibold">{labels.arrival}</h2>
+              <p>{place.address} · {location}, Caldas</p>
+              <div className="flex flex-wrap gap-x-5 gap-y-2">
+                <a className="underline" href={map}>{t.map}</a>
+                <a className="underline" href={directions}>{section.directions}</a>
+              </div>
             </section>
             <section className="space-y-3">
               <h2 className="font-display text-2xl font-semibold">{faq.title}</h2>
               <dl className="space-y-4">
+                <div>
+                  <dt className="font-semibold">{localPlan.question}</dt>
+                  <dd>{localPlan.answer}</dd>
+                </div>
                 <div>
                   <dt className="font-semibold">{faq.first}</dt>
                   <dd>{place.address}. {routeNotes[locale][place.route]}</dd>

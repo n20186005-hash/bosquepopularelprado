@@ -1,0 +1,779 @@
+{
+  "yarumos": {
+    "kind": "forest",
+    "minutes": "120–180",
+    "text": {
+      "es": {
+        "plan": "Reserva la primera parte para senderos y deja el museo para el regreso al sector de entrada.",
+        "question": "¿Hace falta reservar para BioMa?",
+        "answer": "Consulta el horario del museo por separado del acceso al ecoparque."
+      },
+      "en": {
+        "plan": "Spend the first part on the trails and leave the museum for your return to the entrance area.",
+        "question": "Do I need to book BioMa?",
+        "answer": "Check the museum schedule separately from ecopark admission."
+      },
+      "zh": {
+        "plan": "先走林间步道，回到入口片区后再进博物馆。",
+        "question": "去 BioMa 要预约吗？",
+        "answer": "博物馆与生态公园的入场安排分别查询。"
+      }
+    }
+  },
+  "alcazares-arenillo": {
+    "kind": "forest",
+    "minutes": "90–150",
+    "text": {
+      "es": {
+        "plan": "Empieza por el acceso señalizado y pregunta allí por el recorrido hacia el vivero antes de internarte en el bosque.",
+        "question": "¿Dónde conviene parar a escuchar aves?",
+        "answer": "Detente en un ensanche del sendero junto al guadual y mantén libre el paso."
+      },
+      "en": {
+        "plan": "Start at the signed entrance and ask about the nursery route before heading deeper into the forest.",
+        "question": "Where should I stop to listen for birds?",
+        "answer": "Pause at a wide point on the trail near the bamboo grove and keep the path clear."
+      },
+      "zh": {
+        "plan": "从有标识的入口进园，先问清去苗圃的线路，再向林地深处走。",
+        "question": "在哪里停下来听鸟比较合适？",
+        "answer": "选竹林旁较宽的步道停留，给来往的人留出通道。"
+      }
+    }
+  },
+  "parque-del-agua": {
+    "kind": "square",
+    "minutes": "25–45",
+    "text": {
+      "es": {
+        "plan": "Haz el circuito a nivel de la plaza antes de seguir hacia el centro por Carrera 23.",
+        "question": "¿Hay que acercarse al agua para ver las fuentes?",
+        "answer": "Las fuentes se observan desde el perímetro seco; usa el paseo para verlas desde distintos ángulos."
+      },
+      "en": {
+        "plan": "Make a loop at plaza level before continuing downtown along Carrera 23.",
+        "question": "Do I need to approach the water to see the fountains?",
+        "answer": "Watch from the dry perimeter and use the path for different angles."
+      },
+      "zh": {
+        "plan": "沿广场平层绕一圈，再走 23 号路去市中心。",
+        "question": "看喷泉需要走到水边吗？",
+        "answer": "在干燥的外缘就能看清，沿步道换几个角度即可。"
+      }
+    }
+  },
+  "recinto-del-pensamiento": {
+    "kind": "forest",
+    "minutes": "120–180",
+    "text": {
+      "es": {
+        "plan": "Organiza la visita alrededor de la hora de salida del recorrido que reserve tu grupo.",
+        "question": "¿Puedo centrar la visita en la arquitectura?",
+        "answer": "Pregunta al operador por el itinerario que pasa por el Pabellón Zeri."
+      },
+      "en": {
+        "plan": "Plan the visit around your group’s booked tour departure.",
+        "question": "Can I focus the visit on architecture?",
+        "answer": "Ask the operator for the route that includes the Zeri Pavilion."
+      },
+      "zh": {
+        "plan": "先确定预约的导览出发时间，再倒排到达和返程。",
+        "question": "可以把建筑作为参观重点吗？",
+        "answer": "请运营方推荐经过泽里馆的路线。"
+      }
+    }
+  },
+  "rio-blanco": {
+    "kind": "forest",
+    "minutes": "180–240",
+    "text": {
+      "es": {
+        "plan": "Pide al guía el punto de encuentro exacto al reservar; la entrada a la reserva y la salida del sendero son etapas distintas.",
+        "question": "¿Conviene llevar binoculares?",
+        "answer": "Sí, para observar aves sin salir del sendero ni acercarse a ellas."
+      },
+      "en": {
+        "plan": "Ask your guide for the exact meeting point when booking. Reserve entry and trail departure are separate stages.",
+        "question": "Should I bring binoculars?",
+        "answer": "Yes. They help you watch birds without leaving the trail or approaching them."
+      },
+      "zh": {
+        "plan": "预约时向导览员索取准确集合位置，进保护区和从步道起点出发是两个环节。",
+        "question": "需要带望远镜吗？",
+        "answer": "建议带双筒望远镜，留在步道上也能看清鸟类。"
+      }
+    }
+  },
+  "torre-de-chipre": {
+    "kind": "view",
+    "minutes": "45–75",
+    "text": {
+      "es": {
+        "plan": "Empieza en el paseo inferior y decide en la taquilla si añades la subida a la torre.",
+        "question": "¿Se puede visitar sin subir a la torre?",
+        "answer": "El paseo inferior permite observar el paisaje desde el parque."
+      },
+      "en": {
+        "plan": "Start on the lower promenade, then decide at the ticket desk whether to add the tower climb.",
+        "question": "Can I visit without climbing the tower?",
+        "answer": "The lower promenade offers a view from the park."
+      },
+      "zh": {
+        "plan": "先走下层观景步道，再到售票处决定是否登塔。",
+        "question": "不登塔能看风景吗？",
+        "answer": "下层步道就是公园里的观景点。"
+      }
+    }
+  },
+  "parque-de-la-mujer": {
+    "kind": "square",
+    "minutes": "25–45",
+    "text": {
+      "es": {
+        "plan": "Recorre las plazoletas por sus senderos y deja una pausa junto a la zona ajardinada.",
+        "question": "¿Cómo hacer una visita corta?",
+        "answer": "Elige el sendero que enlaza las plazoletas y vuelve por el mismo acceso si vas con prisa."
+      },
+      "en": {
+        "plan": "Follow the paths between the plazas and pause by the planted area.",
+        "question": "How can I make a short visit?",
+        "answer": "Take the path linking the plazas and return through the same entrance if short on time."
+      },
+      "zh": {
+        "plan": "沿小径串起几个小广场，在园艺绿化一侧留出休息时间。",
+        "question": "时间紧怎么逛？",
+        "answer": "走连接小广场的小径，原路返回即可。"
+      }
+    }
+  },
+  "parque-ernesto-gutierrez": {
+    "kind": "square",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Mira el escenario desde la parte alta antes de bajar a la zona de graderías.",
+        "question": "¿Se puede atravesar cuando hay un evento?",
+        "answer": "Sigue el recorrido peatonal que indiquen los organizadores y evita cruzar frente al escenario."
+      },
+      "en": {
+        "plan": "Look at the stage from the upper edge before descending toward the seating.",
+        "question": "Can I cross during an event?",
+        "answer": "Follow the pedestrian route marked by organisers and avoid crossing in front of the stage."
+      },
+      "zh": {
+        "plan": "先从上沿看舞台和座席布局，再下到台阶区。",
+        "question": "有活动时能穿过去吗？",
+        "answer": "按主办方划定的通道走，避开舞台正前方。"
+      }
+    }
+  },
+  "mirador-de-niza": {
+    "kind": "view",
+    "minutes": "30–60",
+    "text": {
+      "es": {
+        "plan": "Haz una primera parada al pie de la torre y decide allí si las escaleras encajan con tu grupo.",
+        "question": "¿Qué hacer si alguien evita escaleras?",
+        "answer": "Acordad un punto de encuentro en la base y separad la subida del paseo de barrio."
+      },
+      "en": {
+        "plan": "Stop at the foot of the tower first and decide whether the stairs suit your group.",
+        "question": "What if someone avoids stairs?",
+        "answer": "Agree on a meeting point at the base and make the climb separate from the neighbourhood visit."
+      },
+      "zh": {
+        "plan": "先到塔底停一下，再判断同行的人是否适合走楼梯。",
+        "question": "同行有人不方便走楼梯怎么办？",
+        "answer": "在塔底约好会合处，把登塔和街区散步分开安排。"
+      }
+    }
+  },
+  "monumento-colonizadores": {
+    "kind": "view",
+    "minutes": "25–45",
+    "text": {
+      "es": {
+        "plan": "Da la vuelta al conjunto por el área peatonal antes de mirar hacia la ladera.",
+        "question": "¿Cuántas escenas escultóricas hay que buscar?",
+        "answer": "Busca los dos conjuntos de bronce y míralos desde más de un lado."
+      },
+      "en": {
+        "plan": "Circle the monument from the pedestrian area before turning to the hillside view.",
+        "question": "How many sculptural scenes should I look for?",
+        "answer": "Look for two bronze groups and view them from more than one side."
+      },
+      "zh": {
+        "plan": "先从人行区绕雕塑一圈，再转向山坡看景。",
+        "question": "要看几组雕塑？",
+        "answer": "找两组青铜群像，从不同方向观察。"
+      }
+    }
+  },
+  "parque-la-enea": {
+    "kind": "square",
+    "minutes": "25–50",
+    "text": {
+      "es": {
+        "plan": "Combina una pausa en la plazoleta con la escultura El Sembrador antes de seguir por el barrio.",
+        "question": "¿Dónde esperar al grupo?",
+        "answer": "Acuerda la portada del parque como punto de encuentro y conserva despejados los senderos."
+      },
+      "en": {
+        "plan": "Combine a plaza break with a look at The Sower before continuing through La Enea.",
+        "question": "Where should our group meet?",
+        "answer": "Agree to meet at the park gateway and keep the paths clear."
+      },
+      "zh": {
+        "plan": "在小广场歇脚时看《播种者》，再继续逛拉埃内亚街区。",
+        "question": "同行的人在哪里集合？",
+        "answer": "约在公园入口牌楼处，别堵住步道。"
+      }
+    }
+  },
+  "palacio-gobernacion": {
+    "kind": "exterior",
+    "minutes": "20–35",
+    "text": {
+      "es": {
+        "plan": "Empieza en la Plaza Bolívar para ver la fachada y luego acércate a los detalles desde la acera.",
+        "question": "¿Hace falta entrar para apreciar el edificio?",
+        "answer": "La plaza permite ver la composición completa de columnas y ornamentación."
+      },
+      "en": {
+        "plan": "Start in Bolívar Square for the full façade, then approach the details from the pavement.",
+        "question": "Do I need to enter to appreciate the palace?",
+        "answer": "The square gives a full view of the columns and ornament."
+      },
+      "zh": {
+        "plan": "先站在玻利瓦尔广场看完整外立面，再沿人行道走近看细节。",
+        "question": "一定要进楼才能看懂建筑吗？",
+        "answer": "在广场就能看清柱列和装饰构图。"
+      }
+    }
+  },
+  "edificio-sanz": {
+    "kind": "exterior",
+    "minutes": "15–30",
+    "text": {
+      "es": {
+        "plan": "Recorre las dos aceras públicas de la esquina para comparar las fachadas y encontrar las figuras del remate.",
+        "question": "¿Por qué conviene mirar desde enfrente?",
+        "answer": "La distancia permite ver juntos el chaflán, los balcones y las estatuas superiores."
+      },
+      "en": {
+        "plan": "Walk the public pavements at the corner to compare façades and find the rooftop figures.",
+        "question": "Why view it from across the street?",
+        "answer": "The distance brings the chamfer, balconies and upper statues into one view."
+      },
+      "zh": {
+        "plan": "走到街角两侧的公共人行道，对比立面并寻找顶部雕像。",
+        "question": "为什么要站到街对面看？",
+        "answer": "退远一点才能同时看清切角、阳台和顶部雕像。"
+      }
+    }
+  },
+  "palacio-arzobispal": {
+    "kind": "exterior",
+    "minutes": "15–30",
+    "text": {
+      "es": {
+        "plan": "Rodea la esquina por las aceras y mira el encuentro de las cornisas desde ambas calles.",
+        "question": "¿Cuál es el detalle más fácil de pasar por alto?",
+        "answer": "Las ménsulas bajo los salientes se ven mejor desde la esquina en diagonal."
+      },
+      "en": {
+        "plan": "Round the corner on the pavements and look at where the cornices meet from both streets.",
+        "question": "Which detail is easy to miss?",
+        "answer": "The brackets under the projections are clearest from a diagonal corner view."
+      },
+      "zh": {
+        "plan": "沿人行道绕过街角，从两条街看檐口的交接。",
+        "question": "哪个细节最容易错过？",
+        "answer": "从街角斜看，更容易发现突出部位下方的托座。"
+      }
+    }
+  },
+  "catedral-manizales": {
+    "kind": "church",
+    "minutes": "45–90",
+    "text": {
+      "es": {
+        "plan": "Reparte la visita entre la plaza, la nave y el horario de la visita guiada al corredor.",
+        "question": "¿La visita a la nave incluye la subida?",
+        "answer": "La subida al Corredor Polaco se organiza como visita guiada; consulta su taquilla."
+      },
+      "en": {
+        "plan": "Divide your time between the square, the nave and the scheduled guided corridor tour.",
+        "question": "Does entering the nave include the ascent?",
+        "answer": "The Polish Corridor ascent is a guided visit. Check at its ticket desk."
+      },
+      "zh": {
+        "plan": "把广场外观、教堂中殿与波兰回廊导览分开安排。",
+        "question": "进主堂就能登塔吗？",
+        "answer": "波兰回廊的登塔另按导览场次安排，可到售票处查询。"
+      }
+    }
+  },
+  "plaza-bolivar": {
+    "kind": "square",
+    "minutes": "25–45",
+    "text": {
+      "es": {
+        "plan": "Cruza desde la catedral hacia el cóndor y gira al final para ver juntas las fachadas de la plaza.",
+        "question": "¿Sirve como punto de encuentro?",
+        "answer": "El Bolívar Cóndor es una referencia visual clara dentro de la plaza."
+      },
+      "en": {
+        "plan": "Cross from the cathedral toward the condor and turn at the end to see the square’s façades together.",
+        "question": "Does it work as a meeting point?",
+        "answer": "The Bolívar Condor is an easy landmark within the square."
+      },
+      "zh": {
+        "plan": "从主教座堂一侧走到秃鹰雕像，到了再回望广场周围的立面。",
+        "question": "这里适合约人见面吗？",
+        "answer": "广场上的秃鹰玻利瓦尔雕像很容易辨认，可约在那里。"
+      }
+    }
+  },
+  "estacion-ferrocarril": {
+    "kind": "exterior",
+    "minutes": "20–35",
+    "text": {
+      "es": {
+        "plan": "Haz el recorrido por el frente de la estación antes de acercarte a la portería universitaria.",
+        "question": "¿Se entra como a un museo?",
+        "answer": "El edificio forma parte de un campus. Utiliza el espacio público y consulta en portería los accesos autorizados."
+      },
+      "en": {
+        "plan": "Walk the front of the station before approaching the university gate.",
+        "question": "Can I enter as I would a museum?",
+        "answer": "The building is on a campus. Use the public approach and ask at the gate about authorised access."
+      },
+      "zh": {
+        "plan": "先沿旧站正面走一段，再靠近大学门卫处。",
+        "question": "能像进博物馆一样直接进去吗？",
+        "answer": "旧站是大学校区的一部分，从公共侧参观，入内先问门卫。"
+      }
+    }
+  },
+  "escuela-juan-xxiii": {
+    "kind": "exterior",
+    "minutes": "15–25",
+    "text": {
+      "es": {
+        "plan": "Mantente en la acera pública y observa el reloj y las ventanas sin acercarte a los cerramientos.",
+        "question": "¿Hay una ruta interior?",
+        "answer": "Organiza la parada como visita exterior y respeta el perímetro de las obras."
+      },
+      "en": {
+        "plan": "Stay on the public pavement and view the clock and windows without approaching barriers.",
+        "question": "Is there an indoor route?",
+        "answer": "Plan an exterior stop and respect the work-site perimeter."
+      },
+      "zh": {
+        "plan": "留在公共人行道，从外面看钟与窗户，避开围挡。",
+        "question": "有室内参观路线吗？",
+        "answer": "按外观参观安排，遵守施工范围的围挡。"
+      }
+    }
+  },
+  "estacion-antigua-cable": {
+    "kind": "exterior",
+    "minutes": "15–30",
+    "text": {
+      "es": {
+        "plan": "Sigue Avenida Santander para ver el corredor de madera antes de pasar al Parque Antonio Nariño.",
+        "question": "¿Es la terminal del cable urbano actual?",
+        "answer": "Es la estación histórica del antiguo cable; para ver el transporte en servicio busca su estación de pasajeros correspondiente."
+      },
+      "en": {
+        "plan": "Follow Avenida Santander to see the timber gallery before continuing to Antonio Nariño Park.",
+        "question": "Is this the present-day urban cable car terminal?",
+        "answer": "This is the historic freight cable station. For the running service, look for its relevant passenger station."
+      },
+      "zh": {
+        "plan": "沿桑坦德大道看木回廊，再去安东尼奥·纳里尼奥公园。",
+        "question": "这里是现在运营的城市缆车站吗？",
+        "answer": "这里是旧货运索道站。乘坐现行缆车要导航到对应的客运站。"
+      }
+    }
+  },
+  "torre-herveo": {
+    "kind": "exterior",
+    "minutes": "15–25",
+    "text": {
+      "es": {
+        "plan": "Entra por el parque, camina alrededor de la torre y observa cómo se cruzan los refuerzos diagonales.",
+        "question": "¿Hace falta subir para entender la estructura?",
+        "answer": "La base y los lados visibles desde el parque permiten leer el arriostramiento."
+      },
+      "en": {
+        "plan": "Approach through the park, circle the tower and look at how the diagonal braces cross.",
+        "question": "Do I have to climb to understand the structure?",
+        "answer": "The base and sides visible from the park show how the bracing works."
+      },
+      "zh": {
+        "plan": "从公园侧走近，绕塔一圈，看斜撑是怎样交叉的。",
+        "question": "要爬塔才能看懂结构吗？",
+        "answer": "在公园就能从塔基和侧面看清斜撑。"
+      }
+    }
+  },
+  "palacio-bellas-artes": {
+    "kind": "exterior",
+    "minutes": "20–35",
+    "text": {
+      "es": {
+        "plan": "Empieza por el ángulo que muestra la proa y continúa hasta la fachada de entrada.",
+        "question": "¿Cuándo vale la pena entrar?",
+        "answer": "Combina la parada exterior con una exposición universitaria que figure en la agenda."
+      },
+      "en": {
+        "plan": "Start where the bow-like profile is clearest, then follow the building to its entrance façade.",
+        "question": "When is it worth going inside?",
+        "answer": "Pair the exterior stop with a university exhibition listed on the programme."
+      },
+      "zh": {
+        "plan": "先看像船头的建筑转角，再沿外墙走到入口立面。",
+        "question": "什么时候适合进馆？",
+        "answer": "把外观参观和大学日程表上有开放的展览安排在同一次行程。"
+      }
+    }
+  },
+  "teatro-los-fundadores": {
+    "kind": "venue",
+    "minutes": "30–45",
+    "text": {
+      "es": {
+        "plan": "Localiza la sala indicada en tu entrada y deja tiempo para recorrer el parque de enfrente.",
+        "question": "¿El tiempo recomendado cubre una función?",
+        "answer": "Corresponde al entorno y la llegada. Añade la duración anunciada de tu espectáculo."
+      },
+      "en": {
+        "plan": "Find the auditorium on your ticket and leave time for the park opposite.",
+        "question": "Does the suggested time cover a performance?",
+        "answer": "It covers the approach and grounds. Add the advertised running time of your show."
+      },
+      "zh": {
+        "plan": "先认清票上对应的厅，再留时间到对面的公园走一圈。",
+        "question": "建议停留时间包括看演出吗？",
+        "answer": "这段时间留给抵达和逛场馆周边，演出时长按节目另算。"
+      }
+    }
+  },
+  "santuario-fatima": {
+    "kind": "church",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Detente en el atrio para ver la aguja y reserva la visita a mosaicos para fuera de las celebraciones.",
+        "question": "¿Dónde consultar el horario de misa?",
+        "answer": "Usa la agenda parroquial enlazada en el bloque de gestión."
+      },
+      "en": {
+        "plan": "Stop in the forecourt to see the spire and look at the mosaics between services.",
+        "question": "Where can I check Mass times?",
+        "answer": "Use the parish schedule linked in the management section."
+      },
+      "zh": {
+        "plan": "先在前庭看尖塔，择礼拜间隙进内看马赛克。",
+        "question": "在哪里查弥撒时间？",
+        "answer": "从管理板块打开教区链接，查看堂区弥撒安排。"
+      }
+    }
+  },
+  "iglesia-rosario-chipre": {
+    "kind": "church",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Llega por Calle 12 y deja la visita interior para un momento sin oficio antes de seguir al paseo de Chipre.",
+        "question": "¿Es el mismo templo que la catedral del centro?",
+        "answer": "Son dos edificios en barrios distintos. Para esta iglesia navega a Calle 12 #11-41 en Chipre."
+      },
+      "en": {
+        "plan": "Arrive via Calle 12 and visit inside between services before continuing to the Chipre promenade.",
+        "question": "Is this the same church as the downtown cathedral?",
+        "answer": "They are separate buildings in different neighbourhoods. For this church use Calle 12 #11-41 in Chipre."
+      },
+      "zh": {
+        "plan": "从 12 街到堂口，礼拜间隙再入内，然后继续去奇普雷步道。",
+        "question": "和市中心的主教座堂是同一座吗？",
+        "answer": "两座教堂在不同街区。来这里请导航到奇普雷的 12 街 11-41 号。"
+      }
+    }
+  },
+  "plaza-de-toros": {
+    "kind": "venue",
+    "minutes": "20–35",
+    "text": {
+      "es": {
+        "plan": "Acércate por Avenida Centenario y observa el anillo exterior desde una acera amplia.",
+        "question": "¿Cómo ver el interior de la plaza?",
+        "answer": "Consulta una actividad programada y utiliza el acceso y sector de tu entrada."
+      },
+      "en": {
+        "plan": "Approach via Avenida Centenario and view the outer ring from a wide pavement.",
+        "question": "How can I see the inside of the bullring?",
+        "answer": "Find a scheduled event and use the entrance and seating section on your ticket."
+      },
+      "zh": {
+        "plan": "沿百年大道走到场馆外侧，在较宽的人行道看环形外墙。",
+        "question": "怎么进去看内部？",
+        "answer": "先看有没有安排开放的活动，再按票面标注的入口和座区入场。"
+      }
+    }
+  },
+  "plaza-de-mercado": {
+    "kind": "market",
+    "minutes": "40–70",
+    "text": {
+      "es": {
+        "plan": "Elige un pabellón para empezar y vuelve al cruce central antes de cambiar de sector.",
+        "question": "¿Cuál es la forma más fácil de orientarse?",
+        "answer": "Busca las cerchas sobre el cruce central y cuenta desde allí los pabellones que ya visitaste."
+      },
+      "en": {
+        "plan": "Start in one hall and return to the central crossing before changing sectors.",
+        "question": "What is the easiest way to orient myself?",
+        "answer": "Find the trusses over the central crossing and use them to track which halls you have visited."
+      },
+      "zh": {
+        "plan": "先选一个馆进，想换馆时先回中央交汇处找方向。",
+        "question": "怎样在市场里认路？",
+        "answer": "认中央交汇处上方的桁架，以此为参照记住逛过哪些馆。"
+      }
+    }
+  },
+  "parque-caldas": {
+    "kind": "square",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Haz una pausa junto a la estatua y continúa hacia el parque Ernesto Gutiérrez por el centro.",
+        "question": "¿Con qué otra parada se combina a pie?",
+        "answer": "El parque Ernesto Gutiérrez queda en las mismas carreras, entre las calles 30 y 31."
+      },
+      "en": {
+        "plan": "Pause by the statue, then continue through downtown toward Ernesto Gutiérrez Park.",
+        "question": "What can I pair with it on foot?",
+        "answer": "Ernesto Gutiérrez Park lies on the same carreras between Calles 30 and 31."
+      },
+      "zh": {
+        "plan": "在卡尔达斯雕像旁停一会儿，再步行去埃内斯托·古铁雷斯公园。",
+        "question": "步行还能搭配哪里？",
+        "answer": "埃内斯托·古铁雷斯公园沿同一组道路到 30、31 街之间即可到达。"
+      }
+    }
+  },
+  "parque-los-fundadores": {
+    "kind": "square",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Sigue la línea de columnas y usa el cruce señalizado antes de acercarte al teatro.",
+        "question": "¿Qué lado conviene para combinar parque y teatro?",
+        "answer": "Termina en el extremo orientado hacia el teatro para aprovechar el cruce."
+      },
+      "en": {
+        "plan": "Follow the row of columns and use the marked crossing to approach the theatre.",
+        "question": "Which side is best for pairing the park with the theatre?",
+        "answer": "Finish at the theatre-facing end to use the crossing."
+      },
+      "zh": {
+        "plan": "先沿纪念柱走，去对面剧院时走标线过街处。",
+        "question": "公园与剧院一起游，从哪端走方便？",
+        "answer": "最后走到朝剧院的一端，方便利用过街点。"
+      }
+    }
+  },
+  "parque-cristo-rey": {
+    "kind": "square",
+    "minutes": "20–40",
+    "text": {
+      "es": {
+        "plan": "Empieza por el paseo adoquinado junto a la iglesia y detente en el sector de la fuente.",
+        "question": "¿Qué árbol da nombre al paseo?",
+        "answer": "Busca las araucarias junto al tramo adoquinado."
+      },
+      "en": {
+        "plan": "Start on the paved walk next to the church and stop by the fountain area.",
+        "question": "Which tree gives the promenade its name?",
+        "answer": "Look for the araucarias along the paved stretch."
+      },
+      "zh": {
+        "plan": "从教堂旁铺石步道出发，在喷泉片区歇一歇。",
+        "question": "步道以什么树得名？",
+        "answer": "沿铺石路找高耸的南洋杉。"
+      }
+    }
+  },
+  "museo-universidad-caldas": {
+    "kind": "museum",
+    "minutes": "60–100",
+    "text": {
+      "es": {
+        "plan": "Empieza por las muestras del día en el Centro Cultural Rogelio Salmona y selecciona las salas que más te interesen.",
+        "question": "¿Se puede hacer una visita corta?",
+        "answer": "Escoge una colección o exposición concreta en vez de recorrer todas las salas."
+      },
+      "en": {
+        "plan": "Begin at the Rogelio Salmona Cultural Centre and choose galleries from the exhibitions on that day.",
+        "question": "Can I make a short visit?",
+        "answer": "Choose one collection or exhibition instead of visiting every room."
+      },
+      "zh": {
+        "plan": "到罗赫略·萨尔莫纳文化中心后，先看当天展览清单，再选最感兴趣的展厅。",
+        "question": "时间少怎么逛？",
+        "answer": "先选一个收藏方向或专题展，没必要走完所有展厅。"
+      }
+    }
+  },
+  "museo-samoga": {
+    "kind": "museum",
+    "minutes": "60–100",
+    "text": {
+      "es": {
+        "plan": "Entra por el frente de Palogrande y comprueba si la jornada combina módulos y observatorio.",
+        "question": "¿El observatorio se recorre como cualquier sala?",
+        "answer": "Consulta la sesión prevista. Organiza la exposición interactiva y el observatorio como paradas separadas."
+      },
+      "en": {
+        "plan": "Approach from Palogrande and check whether the day includes both hands-on exhibits and an observatory session.",
+        "question": "Can I enter the observatory like any other gallery?",
+        "answer": "Check the session schedule. Plan the hands-on museum and the observatory as separate stops."
+      },
+      "zh": {
+        "plan": "从帕洛格兰德一侧到馆，查看当天是否同时安排互动展项和天文活动。",
+        "question": "天文台和普通展厅一样随到随进吗？",
+        "answer": "先查当天场次，把互动展览与天文台活动分别安排。"
+      }
+    }
+  },
+  "banco-republica-centro-cultural": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "text": {
+      "es": {
+        "plan": "Consulta la cartelera y decide entre sala de lectura, muestra o concierto antes de salir del centro.",
+        "question": "¿Dónde organizar una pausa bajo techo cerca de Plaza Bolívar?",
+        "answer": "La sala de lectura permite una parada breve dentro del centro cultural durante su apertura."
+      },
+      "en": {
+        "plan": "Check the programme and choose between reading room, exhibition or concert before starting out.",
+        "question": "Where can I plan an indoor break near Bolívar Square?",
+        "answer": "The cultural centre’s reading room works for a short stop during opening hours."
+      },
+      "zh": {
+        "plan": "先查活动表，决定去阅览室、看展还是听音乐会。",
+        "question": "玻利瓦尔广场附近哪儿可安排室内休息？",
+        "answer": "文化中心开放时可到阅览室短暂停留。"
+      }
+    }
+  },
+  "termales-tierra-viva": {
+    "kind": "thermal",
+    "minutes": "120–180",
+    "text": {
+      "es": {
+        "plan": "Separa el horario de las piscinas de la reserva de alojamiento y acuerda el regreso antes de entrar.",
+        "question": "¿Qué colectivo sirve para llegar?",
+        "answer": "El operador señala la ruta Gran Caldas Enea/Gallinazo. Baja en el acceso del km 2 de la vía a Enea."
+      },
+      "en": {
+        "plan": "Treat pool hours and room bookings separately, and plan the return before entering.",
+        "question": "Which minibus serves the site?",
+        "answer": "The operator lists Gran Caldas’s Enea/Gallinazo route. Get off at the kilometre 2 entrance on the road to Enea."
+      },
+      "zh": {
+        "plan": "泡汤时间和住宿预约分开查，入场前先安排返程。",
+        "question": "坐哪条小巴？",
+        "answer": "运营方列出 Gran Caldas 的 Enea/Gallinazo 线，在 Enea 公路 2 公里处的入口下车。"
+      }
+    }
+  },
+  "termales-el-otono": {
+    "kind": "thermal",
+    "minutes": "150–240",
+    "text": {
+      "es": {
+        "plan": "Elige pasadía o alojamiento antes de viajar y lleva a mano el nombre del establecimiento al llegar al km 5.",
+        "question": "¿El nombre El Otoño identifica una sola entrada?",
+        "answer": "Comprueba que el punto de llegada sea Hotel Termales El Otoño y que coincida con tu reserva."
+      },
+      "en": {
+        "plan": "Choose day admission or lodging ahead and keep the property name handy as you reach kilometre 5.",
+        "question": "Does the name El Otoño identify a single entrance?",
+        "answer": "Make sure the arrival point is Hotel Termales El Otoño and matches your booking."
+      },
+      "zh": {
+        "plan": "出发前选好日票或住宿，到 5 公里路段时按酒店全名认入口。",
+        "question": "叫 El Otoño 的温泉只有一个入口吗？",
+        "answer": "进场点要与预约中的 Hotel Termales El Otoño 相符，按酒店全名确认。"
+      }
+    }
+  },
+  "termales-del-ruiz": {
+    "kind": "thermal",
+    "minutes": "150–240",
+    "text": {
+      "es": {
+        "plan": "Organiza el acceso por La Esperanza o Gallinazo con el hotel y lleva abrigo para caminar fuera del agua.",
+        "question": "¿El pasadía incluye subir al parque nacional?",
+        "answer": "El pasadía es del hotel. Si también vas a Brisas-Kumanday, organiza aparte el ingreso del parque."
+      },
+      "en": {
+        "plan": "Confirm the approach via La Esperanza or Gallinazo with the hotel and bring a warm layer for time out of the water.",
+        "question": "Does a day pass include entry to the national park?",
+        "answer": "The pass is for the hotel. Arrange Brisas-Kumanday park entry separately if combining the two."
+      },
+      "zh": {
+        "plan": "先向酒店确认走拉埃斯佩兰萨还是加利纳索，带件保暖衣服供出水后走动。",
+        "question": "温泉日票包括国家公园吗？",
+        "answer": "日票用于酒店温泉。另去布里萨斯—库曼达伊需单独办入园。"
+      }
+    }
+  },
+  "brisas-kumanday": {
+    "kind": "mountain",
+    "minutes": "180–240",
+    "text": {
+      "es": {
+        "plan": "Reserva margen para registro y charla antes de subir por el tramo vehicular autorizado.",
+        "question": "¿Puedo seguir por mi cuenta desde el centro de visitantes?",
+        "answer": "El recorrido se realiza por el corredor vehicular habilitado y según las indicaciones del operador autorizado."
+      },
+      "en": {
+        "plan": "Allow time for registration and the induction before the authorised vehicle route.",
+        "question": "Can I continue on my own from the visitor centre?",
+        "answer": "Follow the authorised operator’s instructions and the designated vehicle corridor."
+      },
+      "zh": {
+        "plan": "把登记和入园说明的时间预留在核准车行线路之前。",
+        "question": "到了游客中心可以自行继续上山吗？",
+        "answer": "按授权运营方指示，沿允许通行的车行走廊游览。"
+      }
+    }
+  },
+  "hacienda-venecia": {
+    "kind": "farm",
+    "minutes": "120–180",
+    "text": {
+      "es": {
+        "plan": "Elige idioma y modalidad del tour antes de salir y reserva un margen para el último tramo rural.",
+        "question": "¿Dónde encuentro el punto final para el conductor?",
+        "answer": "Comparte el código 2CQP+6G y confirma con la hacienda en cuál acceso se reúne el grupo."
+      },
+      "en": {
+        "plan": "Choose the tour language and format before leaving and allow time for the final rural road.",
+        "question": "What final location should I share with my driver?",
+        "answer": "Share plus code 2CQP+6G and confirm the group meeting entrance with the farm."
+      },
+      "zh": {
+        "plan": "出发前选定导览语言与形式，并给最后一段乡间道路留出余量。",
+        "question": "可以给司机什么定位？",
+        "answer": "发 2CQP+6G 位置码，同时向庄园确认团队在哪个入口集合。"
+      }
+    }
+  }
+}

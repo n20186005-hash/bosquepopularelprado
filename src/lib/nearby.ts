@@ -89,6 +89,8 @@ const paid = { es: 'De pago', en: 'Paid admission', zh: '付费入场' };
 const ecoparks = 'Promotora de Eventos y Turismo de Manizales';
 type Translated = Record<keyof typeof copy, string>;
 
+export const corridorVisitorSource = 'https://visitmanizales.com/que-hacer-en-manizales/turismo-en-la-ciudad/catedral-corredor-polaco/';
+
 export const visitorDetails: Record<string, { operator?: string; hours?: Translated; cost?: Translated }> = {
   'termales-tierra-viva': {
     cost: paid,
@@ -122,6 +124,10 @@ export const visitorDetails: Record<string, { operator?: string; hours?: Transla
     hours: { es: 'Todos los días, 06:00–18:00', en: 'Daily, 06:00–18:00', zh: '每日 06:00–18:00' },
   },
   'mirador-de-niza': { cost: free },
+  'catedral-manizales': {
+    hours: { es: 'Corredor Polaco: salidas cada hora de 10:30 a 17:30, todos los días.', en: 'Polish Corridor: hourly departures from 10:30 to 17:30, daily.', zh: '波兰回廊导览每日 10:30–17:30，每小时一场。' },
+    cost: { es: 'Corredor Polaco: 11.000 COP por persona según VisitManizales. Consulta la tarifa de taquilla.', en: 'Polish Corridor: COP 11,000 per person as listed by VisitManizales. Check the ticket desk rate.', zh: 'VisitManizales 列出的波兰回廊导览价为每人 11,000 哥伦比亚比索，购票时查看售票处当日价格。' },
+  },
   'palacio-gobernacion': { operator: 'Gobernación de Caldas' },
   'edificio-sanz': { operator: 'Dirección de Impuestos y Aduanas Nacionales (DIAN)' },
   'estacion-ferrocarril': { operator: 'Universidad Autónoma de Manizales' },
