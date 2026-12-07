@@ -1,9 +1,20 @@
 import data from '@/data/nearby.json';
+import excursionData from '@/data/nearby-excursions.json';
 import { routing } from '@/i18n/routing';
 import { getBaseUrl } from '@/lib/env';
 
 export const places = data;
 export type Place = (typeof places)[number];
+
+type Excursion = { source: string; booking: string; operator: string; steps: Record<keyof typeof copy, string[]> };
+export const excursions: Record<string, Excursion | undefined> = excursionData;
+
+export const excursionCopy = {
+  es: { title: 'Termales, Nevado del Ruiz y fincas de café', source: 'Información del operador', booking: 'Consultar disponibilidad y reservas', route: 'Recorrido recomendado' },
+  en: { title: 'Hot springs, Nevado del Ruiz and coffee farms', source: 'Operator information', booking: 'Check availability and book', route: 'Suggested itinerary' },
+  zh: { title: '温泉、鲁伊斯雪山与乡村咖啡庄园', source: '运营方游览信息', booking: '查询名额与预约', route: '建议游览路线' },
+};
+
 
 export const copy = {
   es: {
@@ -44,7 +55,7 @@ export const copy = {
 export const guideUrl = 'https://feriademanizales.gov.co/wp-content/uploads/2025/12/Guia-de-Viaje-MZL-31-12-25-1.pdf';
 
 export function placeMap(place: Place) {
-  const query = [place.name.es.split(/ y | \(/)[0], place.address, 'Manizales, Caldas, Colombia'].join(', ');
+  const query = [place.name.es.split(/ y | \(| · /)[0], place.address, place.locality ?? 'Manizales', 'Caldas, Colombia'].join(', ');
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
@@ -62,6 +73,20 @@ const ecoparks = 'Promotora de Eventos y Turismo de Manizales';
 type Translated = Record<keyof typeof copy, string>;
 
 export const visitorDetails: Record<string, { operator?: string; hours?: Translated; cost?: Translated }> = {
+  'termales-tierra-viva': {
+    cost: paid,
+    hours: { es: 'Todos los días, 09:00–23:00', en: 'Daily, 09:00–23:00', zh: '每日 09:00–23:00' },
+  },
+  'termales-el-otono': { cost: paid },
+  'termales-del-ruiz': {
+    cost: paid,
+    hours: { es: 'Pasadía, 08:00–18:00', en: 'Day visits, 08:00–18:00', zh: '温泉日游 08:00–18:00' },
+  },
+  'brisas-kumanday': {
+    cost: { es: 'Entrada y seguro obligatorio. Consulta la tarifa por visitante y vehículo.', en: 'Admission and mandatory insurance. Check the rates for visitors and vehicles.', zh: '需付入园费并购买强制意外保险，出发前查询游客和车辆收费。' },
+    hours: { es: '08:00–14:00. Última inducción a las 13:30.', en: '08:00–14:00. Last induction at 13:30.', zh: '08:00–14:00，最后一场入园说明 13:30。' },
+  },
+  'hacienda-venecia': { cost: paid },
   yarumos: {
     operator: ecoparks, cost: free,
     hours: { es: 'Martes a domingo y festivos, 08:30–17:00', en: 'Tuesday to Sunday and public holidays, 08:30–17:00', zh: '周二至周日及公共假日 08:30–17:00' },
@@ -103,6 +128,8 @@ export const routeNotes: Record<keyof typeof copy, string[]> = {
     'Avenida Santander es una referencia para El Cable y el Estadio Palogrande. Para La Enea, Milán o Fátima, introduce el destino exacto y revisa la pendiente del último tramo.',
     'Usa Plaza Bolívar como punto de orientación en el centro. Las carreras y las calles se cruzan en pendiente, de modo que conviene acercarse al edificio por la acera de su propia dirección.',
     'Toma como referencia la Carrera 23 en el sector de Los Fundadores. Comprueba el cruce hacia el parque o equipamiento elegido antes de seguir por la siguiente cuadra.',
+    'Gallinazo y La Esperanza son accesos distintos. Selecciona el punto exacto y confirma la vía con el operador antes de salir.',
+    'Para la finca cafetera, usa el pin del operador y confirma el último tramo antes de salir de Manizales.',
   ],
   en: [
     'Plan the outing from the park or reserve entrance shown on the map. The ecoparks have entrances in different parts of the city, so choose a single forest for a half-day trip.',
@@ -110,6 +137,8 @@ export const routeNotes: Record<keyof typeof copy, string[]> = {
     'Avenida Santander is a useful reference for El Cable and Palogrande Stadium. For La Enea, Milán or Fátima, enter the exact destination and check the slope of the last stretch.',
     'Use Bolívar Square to orient yourself downtown. Streets meet on steep slopes here, so approach the building on the pavement for its listed address.',
     'Use Carrera 23 to orient yourself around Los Fundadores. Check the crossing for your park or venue before walking on to the next block.',
+    'Gallinazo and La Esperanza are different approaches. Select the exact entrance and confirm the road with the operator before setting out.',
+    'For the coffee farm, use the operator’s pin and confirm the final stretch before leaving Manizales.',
   ],
   zh: [
     '从地图标出的公园或保护区入口规划行程。各生态公园分布在不同片区，只有半天时，选一处森林游览最从容。',
@@ -117,6 +146,8 @@ export const routeNotes: Record<keyof typeof copy, string[]> = {
     '去索道片区或帕洛格兰德体育场，可用桑坦德大道找方向。去拉埃内亚、米兰或法蒂玛片区时，输入具体目的地，再看最后一段道路的坡度。',
     '在市中心用玻利瓦尔广场找方向。街路常在坡上交会，按所列门牌，从建筑所在一侧的人行道靠近。',
     '在创始人片区，可用 23 号路找方向。先确认通往所选公园或场馆的过街点，再步行去下一个路口。',
+    '加利纳索和拉埃斯佩兰萨是不同的进场方向。出发前选定具体入口，并向运营方核对道路。',
+    '参观咖啡庄园时使用庄园的定位，离开马尼萨莱斯之前先确认最后一段道路。',
   ],
 };
 

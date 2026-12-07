@@ -510,5 +510,90 @@
       "zh": "文化中心集图书馆、展览和音乐会于一处。查好活动安排后，可从玻利瓦尔广场步行过去看展或去阅览室。"
     },
     "route": 3
+  },
+  {
+    "slug": "termales-tierra-viva",
+    "guidePage": 62,
+    "address": "Km 2 vía Enea, vereda Gallinazo",
+    "name": {
+      "es": "Termales Tierra Viva",
+      "en": "Tierra Viva Hot Springs",
+      "zh": "蒂耶拉维瓦温泉"
+    },
+    "intro": {
+      "es": "En Gallinazo, las piscinas termales ocupan una ladera verde a pocos minutos de La Enea. Separa el baño, la comida y el regreso: el colectivo Enea/Gallinazo y el taxi son opciones distintas para organizar la salida.",
+      "en": "In Gallinazo, the thermal pools sit on a green slope near La Enea. Plan time for bathing, a meal and the return trip. The Enea/Gallinazo minibus and a taxi are both options.",
+      "zh": "加利纳索的温泉池坐落在拉埃内亚附近的绿坡上。泡汤、吃饭和返程可分开安排，前往这里可选 Enea/Gallinazo 小巴或出租车。"
+    },
+    "route": 5,
+    "locality": "Villamaría"
+  },
+  {
+    "slug": "termales-el-otono",
+    "guidePage": 61,
+    "address": "Km 5, vía antigua al Nevado del Ruiz",
+    "name": {
+      "es": "Hotel Termales El Otoño",
+      "en": "El Otoño Hot Springs Hotel",
+      "zh": "埃尔奥托尼奥温泉酒店"
+    },
+    "intro": {
+      "es": "El hotel termal ocupa un predio de montaña en la antigua vía al Nevado del Ruiz. El pasadía permite organizar la visita en torno a las piscinas. Si eliges hospedaje, añade tiempo para disfrutar del entorno y cenar en el lugar.",
+      "en": "This hot springs hotel occupies a mountain property on the old road to Nevado del Ruiz. A day pass lets you plan around the pools. If staying overnight, allow time for the grounds and dinner on site.",
+      "zh": "温泉酒店位于通往鲁伊斯雪山的旧公路旁。买日票可以把行程主要留给泡汤，住一晚则可多逛园区，在酒店吃晚饭。"
+    },
+    "route": 5,
+    "locality": "Villamaría"
+  },
+  {
+    "slug": "termales-del-ruiz",
+    "guidePage": 62,
+    "address": "Paraje de Termales, vía al Nevado del Ruiz",
+    "name": {
+      "es": "Hotel Termales del Ruiz",
+      "en": "Termales del Ruiz Hot Springs Hotel",
+      "zh": "鲁伊斯温泉酒店"
+    },
+    "intro": {
+      "es": "A unos 3.500 metros de altitud, este hotel ofrece piscinas termales y paseos por un paisaje de páramo. El vapor y la vegetación de montaña hacen que una pausa junto a la piscina valga tanto como el baño.",
+      "en": "At about 3,500 metres, the hotel offers thermal pools and walks through páramo scenery. Steam and highland vegetation make a pause beside the pool part of the visit.",
+      "zh": "酒店海拔约 3500 米，有温泉池和高山草甸景观步道。池边的蒸汽与高山植被本身就值得停下来看看。"
+    },
+    "route": 5,
+    "locality": "Villamaría"
+  },
+  {
+    "slug": "brisas-kumanday",
+    "guidePage": 0,
+    "address": "Centro de Visitantes Brisas, PNN Los Nevados, acceso por La Esperanza",
+    "name": {
+      "es": "Centro de Visitantes Brisas · Sector Brisas-Kumanday",
+      "en": "Brisas Visitor Centre and Kumanday Route",
+      "zh": "布里萨斯游客中心与库曼达伊线路"
+    },
+    "intro": {
+      "es": "Brisas es el punto de registro del recorrido vehicular autorizado hacia Kumanday, el Nevado del Ruiz. La visita comienza con una inducción en el centro de visitantes y continúa por Arenales hacia el Valle del Silencio según las condiciones de operación.",
+      "en": "Brisas is the check-in point for the authorised vehicle route toward Kumanday, or Nevado del Ruiz. The visit begins with an induction at the visitor centre and continues via Arenales toward the Valley of Silence when operations permit.",
+      "zh": "布里萨斯是前往库曼达伊（鲁伊斯雪山）核准车行线的登记入口。先在游客中心参加入园说明，再依当天安排沿阿雷纳莱斯一带前往寂静谷。"
+    },
+    "route": 5,
+    "locality": "Villamaría"
+  },
+  {
+    "slug": "hacienda-venecia",
+    "guidePage": 0,
+    "address": "Sector Alto del Naranjo, plus code 2CQP+6G",
+    "name": {
+      "es": "Hacienda Venecia",
+      "en": "Hacienda Venecia Coffee Farm",
+      "zh": "威尼斯咖啡庄园"
+    },
+    "intro": {
+      "es": "Venecia es una finca cafetera en funcionamiento. En el recorrido puedes relacionar los cafetos de la ladera con las etapas de procesamiento y la degustación. La casa y sus galerías enmarcan el paisaje de la finca.",
+      "en": "Venecia is a working coffee farm. The tour links the hillside coffee plants with processing and tasting, while the house and its galleries frame the farm landscape.",
+      "zh": "威尼斯庄园仍在生产咖啡。导览把坡上的咖啡树、加工步骤和品饮串起来，农庄主屋和回廊还提供了观察庄园地形的角度。"
+    },
+    "route": 6,
+    "locality": "Manizales"
   }
 ]

@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 import { contentWidth, guideHeading, NearbyLinks } from '@/components/Nearby';
 import type { Locale } from '@/i18n/routing';
 import { getBaseUrl } from '@/lib/env';
-import { copy, guideFaq, guideUrl, nearbyAlternates, placeMap, places, routeNotes, visitorDetails } from '@/lib/nearby';
+import { copy, excursionCopy, excursions, guideFaq, guideUrl, nearbyAlternates, placeMap, places, routeNotes, visitorDetails } from '@/lib/nearby';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -40,13 +40,24 @@ export default async function PlacePage({ params }: Props) {
   const photo = `/nearby/${slug}.webp`;
   const guidePage = `${guideUrl}#page=${place.guidePage}`;
   const details = visitorDetails[slug];
+  const excursion = excursions[slug];
+  const excursionText = excursionCopy[locale];
+  const location = place.locality ?? 'Manizales';
+  const source = excursion?.source ?? guidePage;
+  const sourceLabel = excursion ? excursionText.source : t.guide;
+  const photoSource = place.guidePage ? guidePage : source;
+  const photoCredit = slug === 'brisas-kumanday' ? 'Magda Ximena Acevedo · Parques Nacionales Naturales de Colombia' :
+    slug === 'hacienda-venecia' ? 'Hacienda Venecia' : t.photos;
   const faq = guideFaq[locale];
   const base = getBaseUrl();
-  const related = places.filter((item) => item.slug !== slug && item.route === place.route).slice(0, 3);
+  const related = places.filter((item) =>
+    item.slug !== slug && (item.route === place.route ||
+      (slug === 'hacienda-venecia' && ['rio-blanco', 'recinto-del-pensamiento'].includes(item.slug))),
+  ).slice(0, 3);
   const facts = [
     [t.address, place.address],
-    [t.place, 'Manizales, Caldas'],
-    [t.operator, details?.operator],
+    [t.place, `${location}, Caldas`],
+    [t.operator, excursion?.operator ?? details?.operator],
     [t.hours, details?.hours?.[locale]],
     [t.cost, details?.cost?.[locale]],
   ];
@@ -63,7 +74,7 @@ export default async function PlacePage({ params }: Props) {
         address: {
           '@type': 'PostalAddress',
           streetAddress: place.address,
-          addressLocality: 'Manizales',
+          addressLocality: location,
           addressRegion: 'Caldas',
           addressCountry: 'CO',
         },
@@ -91,7 +102,7 @@ export default async function PlacePage({ params }: Props) {
           <div className={`${contentWidth} space-y-4 pt-28 pb-14`}>
             <Link href={`/${locale}/nearby`} className="underline">{t.nearby}</Link>
             <h1 className={guideHeading}>{placeName}</h1>
-            <p>{place.address} · Manizales, Caldas</p>
+            <p>{place.address} · {location}, Caldas</p>
             {details?.hours && <p>{details.hours[locale]}</p>}
             <a className="inline-block rounded-lg bg-white px-4 py-2 font-semibold text-nature-900" href={map}>{t.map}</a>
           </div>
@@ -108,7 +119,8 @@ export default async function PlacePage({ params }: Props) {
                   </div>
                 ))}
               </dl>
-              <a href={guidePage} className="mt-3 inline-block underline">{t.guide}</a>
+              <a href={source} className="mt-3 inline-block underline">{sourceLabel}</a>
+              {excursion && <p className="mt-3"><a href={excursion.booking} className="font-semibold underline">{excursionText.booking}</a></p>}
             </section>
             <section className="space-y-2">
               <h2 className="font-display text-2xl font-semibold">{t.transport}</h2>
@@ -116,6 +128,14 @@ export default async function PlacePage({ params }: Props) {
               <p>{t.addressTip}</p>
               <a href={map} className="inline-block underline">{t.map}</a>
             </section>
+            {excursion && (
+              <section className="space-y-3">
+                <h2 className="font-display text-2xl font-semibold">{excursionText.route}</h2>
+                <ol className="list-decimal space-y-2 pl-6">
+                  {excursion.steps[locale].map((step) => <li key={step}>{step}</li>)}
+                </ol>
+              </section>
+            )}
             <section className="space-y-2">
               <h2 className="font-display text-2xl font-semibold">{t.reviews}</h2>
               <a href={map} className="inline-block underline">{t.readReviews}</a>
@@ -130,8 +150,8 @@ export default async function PlacePage({ params }: Props) {
                 <div>
                   <dt className="font-semibold">{faq.access}</dt>
                   <dd>
-                    {[details?.hours?.[locale], details?.cost?.[locale]].filter(Boolean).join(' · ') || faq.accessAnswer}
-                    {' '}<a href={guidePage} className="underline">{t.guide}</a>
+                    {[details?.hours?.[locale], details?.cost?.[locale]].filter(Boolean).join(' · ') || (excursion ? excursionText.booking : faq.accessAnswer)}
+                    {' '}<a href={source} className="underline">{sourceLabel}</a>
                   </dd>
                 </div>
                 {related.length > 0 && (
@@ -151,7 +171,7 @@ export default async function PlacePage({ params }: Props) {
           <figure className="self-start">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={photo} alt={placeName} className="w-full rounded-xl" />
-            <figcaption className="mt-2 text-sm text-[var(--text-secondary)]"><a className="underline" href={guidePage}>{t.photos}</a></figcaption>
+            <figcaption className="mt-2 text-sm text-[var(--text-secondary)]"><a className="underline" href={photoSource}>{photoCredit}</a></figcaption>
           </figure>
         </div>
         <section className={`${contentWidth} space-y-5 pb-12`}>

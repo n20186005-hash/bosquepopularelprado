@@ -4,7 +4,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { contentWidth, guideHeading, NearbyLinks } from '@/components/Nearby';
 import type { Locale } from '@/i18n/routing';
-import { copy, nearbyAlternates, places } from '@/lib/nearby';
+import { copy, excursionCopy, excursions, nearbyAlternates, places } from '@/lib/nearby';
 
 type Props = { params: Promise<{ locale: Locale }> };
 
@@ -35,7 +35,14 @@ export default async function NearbyPage({ params }: Props) {
           </div>
         </div>
         <div className={`${contentWidth} py-10`}>
-          <NearbyLinks locale={locale} items={places} />
+          <section className="mb-10 space-y-5">
+            <h2 className={guideHeading}>{excursionCopy[locale].title}</h2>
+            <NearbyLinks locale={locale} items={places.filter(({ slug }) => excursions[slug])} />
+          </section>
+          <section className="space-y-5">
+            <h2 className={guideHeading}>{t.related}</h2>
+            <NearbyLinks locale={locale} items={places.filter(({ slug }) => !excursions[slug])} />
+          </section>
         </div>
       </main>
       <Footer />

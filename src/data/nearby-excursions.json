@@ -1,0 +1,112 @@
+{
+  "termales-tierra-viva": {
+    "source": "https://www.termalestierraviva.com/",
+    "booking": "https://www.termalestierraviva.com/",
+    "operator": "Termales Tierra Viva",
+    "steps": {
+      "es": [
+        "Desde Manizales o Villamaría toma el colectivo Gran Caldas Enea/Gallinazo, o indica al taxi el km 2 de la vía a Enea.",
+        "Consulta al operador el acceso a piscinas del día. Reserva por separado si también vas a alojarte.",
+        "Después del baño, cambia de ropa antes de salir y confirma el punto de recogida para el regreso."
+      ],
+      "en": [
+        "From Manizales or Villamaría take the Gran Caldas Enea/Gallinazo minibus, or tell your taxi driver to use kilometre 2 on the road to Enea.",
+        "Ask the operator about pool access for your date. Book accommodation separately if you plan to stay overnight.",
+        "After bathing, change clothes before leaving and confirm your return pickup point."
+      ],
+      "zh": [
+        "从马尼萨莱斯或比利亚马里亚乘 Gran Caldas 的 Enea/Gallinazo 小巴，或告诉出租车司机前往 Enea 公路 2 公里处。",
+        "先问运营方当天的温泉入场方式。若要过夜，另订客房。",
+        "泡完换身干衣服，再确认返程上车地点。"
+      ]
+    }
+  },
+  "termales-el-otono": {
+    "source": "https://www.termaleselotono.com/",
+    "booking": "https://www.termaleselotono.com/planes-termales-el-otono",
+    "operator": "Hotel Termales El Otoño S.C.A.",
+    "steps": {
+      "es": [
+        "Selecciona el pasadía o alojamiento con el hotel antes de salir.",
+        "Navega al Hotel Termales El Otoño, km 5, y presenta tu reserva en su acceso.",
+        "Distribuye la visita entre piscinas y descanso. Consulta los servicios incluidos en tu plan."
+      ],
+      "en": [
+        "Arrange a day pass or accommodation with the hotel before setting out.",
+        "Navigate to Hotel Termales El Otoño at kilometre 5 and show your reservation at its entrance.",
+        "Divide the visit between the pools and breaks. Check which services your plan includes."
+      ],
+      "zh": [
+        "出发前向酒店预订温泉日票或住宿。",
+        "导航至旧公路 5 公里处的埃尔奥托尼奥温泉酒店，在酒店入口出示预约。",
+        "泡汤中间留出休息时间，并核对套餐包含的服务。"
+      ]
+    }
+  },
+  "termales-del-ruiz": {
+    "source": "https://termalesdelruiz.com/",
+    "booking": "https://termalesdelruiz.com/",
+    "operator": "Hotel Termales del Ruiz",
+    "steps": {
+      "es": [
+        "Reserva el pasadía o la habitación con el hotel y confirma la vía de llegada.",
+        "Desde Manizales, consulta si te conviene el desvío de La Esperanza o el acceso por Gallinazo.",
+        "Empieza por las piscinas. Si el hotel tiene senderos abiertos, pregunta qué recorrido encaja con el tiempo de tu visita."
+      ],
+      "en": [
+        "Book a day visit or a room with the hotel and confirm your approach road.",
+        "From Manizales, ask whether to take the La Esperanza turnoff or approach via Gallinazo.",
+        "Start with the pools. If the hotel trails are open, ask which walk fits your visit."
+      ],
+      "zh": [
+        "向酒店预订日票或客房，同时确认进场道路。",
+        "从马尼萨莱斯出发前，问酒店当天适合走拉埃斯佩兰萨岔路还是加利纳索方向。",
+        "先到温泉池。如果酒店步道开放，再问哪一段适合本次停留时间。"
+      ]
+    }
+  },
+  "brisas-kumanday": {
+    "source": "https://www.parquesnacionales.gov.co/nuestros-parques/parque-nacional-natural-los-nevados/",
+    "booking": "https://www.reservasnevados.com/",
+    "operator": "Parques Nacionales Naturales de Colombia · Unión Temporal Operación Nevados (UTON)",
+    "steps": {
+      "es": [
+        "Revisa los avisos del parque y reserva con antelación para asegurar cupo. Lleva identificación y tramita el seguro obligatorio.",
+        "Llega al centro de visitantes Brisas para el registro y la inducción obligatoria. La última inducción indicada por el parque es a las 13:30.",
+        "Continúa en el vehículo admitido y respeta las paradas que indique el operador autorizado."
+      ],
+      "en": [
+        "Check park notices and reserve in advance to secure a place. Bring identification and arrange the required insurance.",
+        "Reach Brisas Visitor Centre for registration and mandatory induction. The park lists 13:30 as the last induction.",
+        "Continue in an admitted vehicle and use the stops designated by the authorised operator."
+      ],
+      "zh": [
+        "先查公园公告，提前预约以锁定名额。带上身份证件并办理强制意外保险。",
+        "到布里萨斯游客中心登记并参加必听的入园说明。公园公布的最后一场是 13:30。",
+        "使用获准车辆继续行程，只在授权运营方指定的停靠点下车。"
+      ]
+    }
+  },
+  "hacienda-venecia": {
+    "source": "https://haciendavenecia.com/es/coffee-tour-privado/",
+    "booking": "https://wa.me/573206365719",
+    "operator": "Hacienda Venecia",
+    "steps": {
+      "es": [
+        "Reserva por WhatsApp y elige el idioma, la modalidad y la hora del tour.",
+        "Usa el punto de la finca 2CQP+6G y confirma con el equipo el tramo final y el lugar de encuentro.",
+        "Sigue la visita desde la planta al procesamiento y termina con la degustación programada."
+      ],
+      "en": [
+        "Book by WhatsApp and choose your tour language, format and time.",
+        "Navigate to the farm’s 2CQP+6G pin and confirm the final road and meeting point with the team.",
+        "Follow the visit from coffee plant to processing, then finish with the scheduled tasting."
+      ],
+      "zh": [
+        "通过 WhatsApp 预约，选好导览语言、形式和时间。",
+        "使用庄园的 2CQP+6G 定位，与庄园确认最后一段道路及集合点。",
+        "从咖啡树和加工工序一路看到杯中咖啡，最后参加安排好的品饮。"
+      ]
+    }
+  }
+}
