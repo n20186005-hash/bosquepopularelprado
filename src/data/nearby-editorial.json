@@ -1,0 +1,520 @@
+{
+  "yarumos": {
+    "es": {
+      "background": "El ecoparque incorporó divulgación científica a un bosque urbano: en el mismo predio funcionan BIOS y BioMa, con una experiencia distinta del paseo al aire libre.",
+      "photo": "Desde el mirador, combina las copas del bosque con el perfil urbano en un encuadre horizontal."
+    },
+    "en": {
+      "background": "The ecopark brought science education into an urban forest. BIOS and BioMa share the grounds and offer an indoor counterpart to the trails.",
+      "photo": "From the overlook, frame the canopy and city skyline together in a landscape shot."
+    },
+    "zh": {
+      "background": "生态公园把科普带进城市森林。园区里的 BIOS 和 BioMa 提供与户外步道不同的室内体验。",
+      "photo": "在观景台横向构图，将森林树冠和城市天际线收入同一画面。"
+    }
+  },
+  "alcazares-arenillo": {
+    "es": {
+      "background": "El vivero y los guaduales forman parte de un espacio dedicado a la conservación y a la educación ambiental en la ladera occidental.",
+      "photo": "Busca desde el sendero el contraste entre los tallos de guadua y la luz que entra por el dosel."
+    },
+    "en": {
+      "background": "The nursery and bamboo groves form part of a western hillside park devoted to conservation and environmental education.",
+      "photo": "From the trail, look for the contrast between bamboo stems and light filtering through the canopy."
+    },
+    "zh": {
+      "background": "苗圃和瓜杜阿竹林是这座西坡生态公园的一部分，园区承担保护和环境教育功能。",
+      "photo": "站在步道内拍竹竿与林冠漏光的明暗对比。"
+    }
+  },
+  "parque-del-agua": {
+    "es": {
+      "background": "La forma de gota y las fuentes convierten el agua en el tema del espacio público, junto al acceso occidental del centro.",
+      "photo": "Desde el borde seco de una fuente, encuadra el reflejo y el eje del paseo."
+    },
+    "en": {
+      "background": "The drop-shaped layout and fountains make water the theme of this public space on the western approach to downtown.",
+      "photo": "From the dry edge of a fountain, frame the reflection along the axis of the path."
+    },
+    "zh": {
+      "background": "水滴形平面与喷泉让水成为这处公共空间的主题，公园位于老城西侧入口一带。",
+      "photo": "从喷泉干燥的外缘取景，把倒影与步道轴线放在一起。"
+    }
+  },
+  "recinto-del-pensamiento": {
+    "es": {
+      "background": "El Comité de Cafeteros de Caldas es propietario del recinto. En el Pabellón Zeri, la cubierta de guadua es la pieza que mejor conecta arquitectura y paisaje.",
+      "photo": "Desde la explanada del pabellón, deja espacio alrededor del alero para mostrar su escala frente al bosque."
+    },
+    "en": {
+      "background": "The Caldas Coffee Growers Committee owns the estate. The guadua roof of the Zeri Pavilion is where architecture most visibly meets the landscape.",
+      "photo": "From the pavilion clearing, leave room around the eaves to show the roof’s scale against the forest."
+    },
+    "zh": {
+      "background": "园区归卡尔达斯咖啡种植者委员会所有。泽里馆的大跨度竹屋顶，是观察建筑与山地景观关系的重点。",
+      "photo": "从竹构馆前的开阔地取景，在檐口周围留出空间，让林地衬托屋顶尺度。"
+    }
+  },
+  "rio-blanco": {
+    "es": {
+      "background": "En Río Blanco la protección de la cuenca y la observación de aves comparten el mismo bosque; una salida guiada permite distinguir ambos propósitos.",
+      "photo": "Encuadra el bosque desde los senderos autorizados y guarda el flash al fotografiar fauna."
+    },
+    "en": {
+      "background": "Watershed protection and birdwatching share the same forest at Río Blanco. A guided visit makes both purposes visible.",
+      "photo": "Frame the forest from authorised trails and keep the flash off around wildlife."
+    },
+    "zh": {
+      "background": "里奥布兰科的同一片森林既保护流域，也是观鸟地。跟随导览能了解两者如何结合。",
+      "photo": "从获准通行的步道拍林景，拍野生动物时关闭闪光灯。"
+    }
+  },
+  "torre-de-chipre": {
+    "es": {
+      "background": "La torre y la terraza del Parque Observatorio aprovechan la posición elevada del barrio Chipre en el borde occidental de la ciudad.",
+      "photo": "Fotografía la silueta de la torre desde el paseo inferior, dejando la ladera al fondo."
+    },
+    "en": {
+      "background": "The tower and Observatory Park terrace make use of Chipre’s high ground on the city’s western edge.",
+      "photo": "Photograph the tower silhouette from the lower promenade with the hillside behind it."
+    },
+    "zh": {
+      "background": "观景塔和观景公园平台利用了奇普雷位于城市西缘的高地地势。",
+      "photo": "在下层步道拍塔的剪影，让远处山坡作为背景。"
+    }
+  },
+  "parque-de-la-mujer": {
+    "es": {
+      "background": "El cambio de nombre en 2016 convirtió un lugar de encuentro cotidiano en un homenaje público a Luz Marina Zuluaga.",
+      "photo": "Usa una esquina de la plazoleta para mostrar el contraste entre pavimento y jardinería."
+    },
+    "en": {
+      "background": "The 2016 renaming turned an everyday gathering place into a public tribute to Luz Marina Zuluaga.",
+      "photo": "Use a corner of the plaza to show the contrast between paving and planting."
+    },
+    "zh": {
+      "background": "2016 年更名后，这处日常会面地点也成为纪念卢斯·玛丽娜·苏卢阿加的公共空间。",
+      "photo": "站在小广场一角，让铺地和绿化在同一画面中形成对比。"
+    }
+  },
+  "parque-ernesto-gutierrez": {
+    "es": {
+      "background": "La planta semicircular reúne al público alrededor de una escena abierta, una forma adecuada para las retretas que identifica la guía municipal.",
+      "photo": "Desde el borde superior, usa la curva de las gradas como línea que conduzca al escenario."
+    },
+    "en": {
+      "background": "The semicircular plan gathers people around an open stage, a layout suited to the band concerts noted in the city guide.",
+      "photo": "From the upper edge, use the curved seating to lead the eye toward the stage."
+    },
+    "zh": {
+      "background": "半圆形布局把观众聚向露天表演区，也适合市旅游指南所介绍的乐队演出。",
+      "photo": "从上沿拍摄，以弧形台阶引导视线看向表演区。"
+    }
+  },
+  "mirador-de-niza": {
+    "es": {
+      "background": "En Milán la visita gira alrededor de una torre de 22 metros: el cambio de altura separa la vista de barrio de la panorámica regional.",
+      "photo": "Desde la base, encuadra en vertical la escalera y la estructura de la torre."
+    },
+    "en": {
+      "background": "In Milán, the 22-metre tower changes the perspective from neighbourhood streets to a regional panorama.",
+      "photo": "From the base, frame the staircase and tower structure vertically."
+    },
+    "zh": {
+      "background": "米兰街区这座 22 米高的塔，让视线从街区尺度上升到山谷全景。",
+      "photo": "从塔基向上竖拍，把楼梯与塔身结构放在同一画面。"
+    }
+  },
+  "monumento-colonizadores": {
+    "es": {
+      "background": "Los grupos escultóricos de Vallejo Vargas representan el esfuerzo del viaje y la llegada de quienes fundaron Manizales.",
+      "photo": "Busca un ángulo lateral desde la zona peatonal para que se distingan las figuras superpuestas."
+    },
+    "en": {
+      "background": "Vallejo Vargas’s sculptural groups depict the effort of the journey and the arrival of Manizales’s settlers.",
+      "photo": "Take a side view from the pedestrian area to separate the overlapping figures."
+    },
+    "zh": {
+      "background": "巴列霍·巴尔加斯用两组雕塑呈现建城移民行路的艰辛与抵达的场景。",
+      "photo": "从人行区侧面拍，错开前后重叠的人物。"
+    }
+  },
+  "parque-la-enea": {
+    "es": {
+      "background": "La figura campesina de El Sembrador traslada la memoria del café a un espacio cotidiano del barrio La Enea.",
+      "photo": "Fotografía la postura de la figura de perfil, con margen para el gesto de sembrar."
+    },
+    "en": {
+      "background": "The Sower brings the memory of coffee farming into an everyday public space in La Enea.",
+      "photo": "Photograph the figure in profile, leaving room for the sowing gesture."
+    },
+    "zh": {
+      "background": "《播种者》把咖啡农事记忆带进拉埃内亚居民日常使用的公园。",
+      "photo": "从侧面拍雕像，在播种动作延伸的方向留出画面。"
+    }
+  },
+  "palacio-gobernacion": {
+    "es": {
+      "background": "El palacio de la Gobernación, declarado monumento nacional en 1984, conserva una composición republicana con detalles de inspiración morisca.",
+      "photo": "Desde la plaza, fotografía de frente la sucesión de columnas. De cerca, reserva otro encuadre para los relieves."
+    },
+    "en": {
+      "background": "The Government Palace, declared a national monument in 1984, retains a Republican-era composition with Moorish-inspired details.",
+      "photo": "From the square, frame the row of columns head-on. Use a closer crop for the reliefs."
+    },
+    "zh": {
+      "background": "1984 年列为国家纪念建筑的省政府宫，保留了共和时期的构图与摩尔风格细节。",
+      "photo": "从广场正对拍摄柱列，再用近景拍浮雕。"
+    }
+  },
+  "edificio-sanz": {
+    "es": {
+      "background": "La esquina en chaflán da al edificio dos frentes visibles a la vez. Mercurio y Minerva rematan el ángulo como referencias al comercio y al conocimiento.",
+      "photo": "Desde la acera opuesta, encuadra la esquina completa y luego acerca las figuras superiores."
+    },
+    "en": {
+      "background": "The chamfered corner makes both façades visible at once. Mercury and Minerva crown the angle, referring to commerce and knowledge.",
+      "photo": "From the opposite pavement, frame the full corner, then zoom in on the figures above."
+    },
+    "zh": {
+      "background": "切角让两侧立面可同时入镜，角部顶端的墨丘利和密涅瓦分别让人联想到商业与知识。",
+      "photo": "从对面人行道拍完整切角，再拉近拍上方雕像。"
+    }
+  },
+  "palacio-arzobispal": {
+    "es": {
+      "background": "El diseño de Buscaglione reúne dos fachadas de lenguaje renacentista, con el ornamento concentrado en cornisas, frisos y ménsulas.",
+      "photo": "Desde la esquina pública, busca un ángulo oblicuo que muestre la unión de ambas fachadas."
+    },
+    "en": {
+      "background": "Buscaglione’s design joins two Renaissance-style façades, with ornament concentrated on cornices, friezes and brackets.",
+      "photo": "From the public corner, take an oblique view that shows where the two façades meet."
+    },
+    "zh": {
+      "background": "布斯卡廖内用文艺复兴风格设计两个立面，装饰集中在檐口、饰带与托座。",
+      "photo": "从公共街角斜拍，突出两个立面的交接。"
+    }
+  },
+  "catedral-manizales": {
+    "es": {
+      "background": "La cruz griega, las tres naves y la torre central organizan el templo. El Corredor Polaco pertenece al mismo conjunto y tiene recorrido guiado.",
+      "photo": "La plaza da distancia para incluir la torre; dentro, observa los vitrales y respeta las indicaciones durante el culto."
+    },
+    "en": {
+      "background": "A Greek-cross plan, three naves and a central tower organise the cathedral. The Polish Corridor is part of the same building and has a guided route.",
+      "photo": "Use the square for enough distance to include the tower. Inside, look at the stained glass and follow worship-area instructions."
+    },
+    "zh": {
+      "background": "希腊十字形平面、三条中殿和中央塔构成教堂主体。波兰回廊属于同一座建筑，可参加导览。",
+      "photo": "从广场退远拍全塔楼。入内看彩窗时，遵守礼拜空间的现场提示。"
+    }
+  },
+  "plaza-bolivar": {
+    "es": {
+      "background": "La plaza funciona como marco cívico de la catedral y la Gobernación; el Bolívar Cóndor introduce una lectura escultórica del libertador.",
+      "photo": "Coloca el cóndor en primer plano y deja espacio a la silueta de la catedral."
+    },
+    "en": {
+      "background": "The square is a civic setting for the cathedral and the Government Palace. The Bolívar Condor adds a sculptural interpretation of the liberator.",
+      "photo": "Place the condor in the foreground and leave room for the cathedral silhouette."
+    },
+    "zh": {
+      "background": "广场把主教座堂与省政府宫纳入同一个城市公共空间，《秃鹰玻利瓦尔》则以雕塑重新表现解放者。",
+      "photo": "用雕像作前景，为主教座堂的剪影留出空间。"
+    }
+  },
+  "estacion-ferrocarril": {
+    "es": {
+      "background": "El antiguo terminal del Ferrocarril de Caldas es hoy parte de la Universidad Autónoma. Su fachada larga conserva la escala del programa ferroviario.",
+      "photo": "Fotografía el eje central desde el acceso público y usa las alas de la fachada para dar simetría."
+    },
+    "en": {
+      "background": "The former Caldas Railway terminal now forms part of the Universidad Autónoma. Its long façade retains the scale of a railway building.",
+      "photo": "Photograph the central axis from the public approach and use the wings of the façade for symmetry."
+    },
+    "zh": {
+      "background": "卡尔达斯铁路的旧终点站如今是自治大学校舍，长立面仍保留铁路建筑的尺度。",
+      "photo": "从公共入口拍中轴，以两翼立面形成对称构图。"
+    }
+  },
+  "escuela-juan-xxiii": {
+    "es": {
+      "background": "Construida entre 1912 y 1915, la antigua escuela muestra cómo el bahareque pudo adaptarse a una parcela en pendiente y a un edificio educativo de gran escala.",
+      "photo": "Desde la calle, encuadra el reloj sobre el ritmo de las ventanas sin salir de la acera."
+    },
+    "en": {
+      "background": "Built from 1912 to 1915, the school shows how bahareque construction adapted to a sloping site and a large educational building.",
+      "photo": "From the street, frame the clock over the row of windows while staying on the pavement."
+    },
+    "zh": {
+      "background": "旧校舍建于 1912 至 1915 年，展示巴哈雷克构造怎样适应坡地和大型教学建筑。",
+      "photo": "站在人行道内，把钟和成排窗户一起拍入画面。"
+    }
+  },
+  "estacion-antigua-cable": {
+    "es": {
+      "background": "La terminal de madera del antiguo cable aéreo forma parte del campus de arquitectura de la Universidad Nacional. Aún se distinguen el corredor y la cubierta de teja.",
+      "photo": "Desde Avenida Santander, busca el encuentro entre las columnas de madera y la línea del alero."
+    },
+    "en": {
+      "background": "The timber terminal of the old aerial cable is part of the National University’s architecture campus. Its gallery and tiled roof remain visible.",
+      "photo": "From Avenida Santander, frame the point where the timber columns meet the eaves."
+    },
+    "zh": {
+      "background": "旧货运索道木站房现为哥伦比亚国立大学建筑学院校区的一部分，现存木回廊和瓦屋顶。",
+      "photo": "从桑坦德大道一侧拍木立柱与檐口的交接。"
+    }
+  },
+  "torre-herveo": {
+    "es": {
+      "background": "La torre reconstruye en tierra el recuerdo del cable que enlazaba Mariquita con Manizales; las diagonales son parte de su sistema estructural.",
+      "photo": "Desde el parque, compón en vertical e incluye parte de la base para explicar el arriostramiento."
+    },
+    "en": {
+      "background": "The tower keeps the memory of the Mariquita–Manizales cableway at street level. Its diagonal braces are part of the structural system.",
+      "photo": "Use a vertical frame from the park and keep part of the base visible to show the bracing."
+    },
+    "zh": {
+      "background": "埃尔韦奥塔为马里基塔与马尼萨莱斯间的旧索道留下街头实物记忆，塔身对角斜撑是结构的一部分。",
+      "photo": "从公园侧竖拍，保留一部分塔基来说明斜撑结构。"
+    }
+  },
+  "palacio-bellas-artes": {
+    "es": {
+      "background": "El perfil de proa, el volumen de la torre y las franjas horizontales distinguen a este edificio de lenguaje art déco, hoy ligado a la Universidad de Caldas.",
+      "photo": "Encuadra la fachada desde un ángulo bajo para ver cómo la torre rompe la línea horizontal."
+    },
+    "en": {
+      "background": "The bow-like profile, tower and horizontal bands distinguish this Art Deco building, now associated with the Universidad de Caldas.",
+      "photo": "Use a low angle to show how the tower breaks the horizontal line of the façade."
+    },
+    "zh": {
+      "background": "船头般的轮廓、塔楼和横向条带，是这座装饰艺术建筑的辨识重点，如今建筑与卡尔达斯大学相连。",
+      "photo": "从低角度拍，突出塔楼打破立面横线的效果。"
+    }
+  },
+  "teatro-los-fundadores": {
+    "es": {
+      "background": "El teatro lleva más de seis décadas en la vida cultural de Manizales; su complejo reúne una sala principal y espacios de convenciones.",
+      "photo": "Toma la fachada desde el frente del sector Fundadores; en funciones, respeta las reglas de fotografía de la sala."
+    },
+    "en": {
+      "background": "The theatre has been part of Manizales’s cultural life for more than six decades. The complex combines a main auditorium and convention spaces.",
+      "photo": "Frame the façade from across the Los Fundadores area and follow the auditorium’s photography rules during performances."
+    },
+    "zh": {
+      "background": "剧院已参与马尼萨莱斯的文化生活六十多年，场馆内有主剧场和会议空间。",
+      "photo": "从创始人片区对侧拍外立面；观看演出时遵守剧场拍摄规定。"
+    }
+  },
+  "santuario-fatima": {
+    "es": {
+      "background": "La figura de Romano Vio remata una aguja de perfil moderno. En el interior, los mosaicos ofrecen otra escala de observación.",
+      "photo": "Desde el atrio, usa formato vertical para incluir la figura superior sin cortar la aguja."
+    },
+    "en": {
+      "background": "Romano Vio’s figure crowns a modern spire, while the mosaics inside offer details at a different scale.",
+      "photo": "Use a vertical frame from the forecourt to include the figure without cutting off the spire."
+    },
+    "zh": {
+      "background": "罗马诺·维奥的塑像立于现代尖塔顶部，室内马赛克则适合近看细节。",
+      "photo": "从前庭竖拍，把尖塔和顶部塑像都收进画面。"
+    }
+  },
+  "iglesia-rosario-chipre": {
+    "es": {
+      "background": "La parroquia reproduce el diseño de la antigua catedral perdida en el incendio de 1926. Su silueta permite leer esa historia fuera del centro.",
+      "photo": "Fotografía las torres desde la acera de Calle 12 y cambia de lado para captar el relieve de la fachada."
+    },
+    "en": {
+      "background": "The parish church recreates the earlier cathedral lost in the 1926 fire. Its silhouette keeps that history visible outside downtown.",
+      "photo": "Photograph the towers from Calle 12 and change angle to capture the façade relief."
+    },
+    "zh": {
+      "background": "堂区教堂复现了 1926 年火灾中焚毁的旧主教座堂，在老城之外仍可看到那段历史留下的建筑轮廓。",
+      "photo": "从 12 街人行道拍塔楼，再换个角度拍立面的层次。"
+    }
+  },
+  "plaza-de-toros": {
+    "es": {
+      "background": "La plaza abrió en 1951 durante las celebraciones del centenario de Manizales. Los arcos de inspiración mudéjar distinguen su forma circular.",
+      "photo": "Desde la acera, busca una diagonal que muestre varios arcos en sucesión."
+    },
+    "en": {
+      "background": "The arena opened in 1951 during the city’s centenary celebrations. Mudéjar-inspired arches distinguish the circular building.",
+      "photo": "From the pavement, use a diagonal view to show several arches in succession."
+    },
+    "zh": {
+      "background": "斗牛场在 1951 年马尼萨莱斯百年庆典期间启用，穆德哈尔风格的拱门环绕圆形建筑。",
+      "photo": "从人行道斜拍，带出连续几道拱门。"
+    }
+  },
+  "plaza-de-mercado": {
+    "es": {
+      "background": "La cubierta de cerchas metálicas articula el encuentro de cuatro pabellones; es la referencia más clara para orientarse entre los puestos.",
+      "photo": "En el cruce, apunta hacia la cubierta y pide permiso antes de retratar a quienes trabajan en los puestos."
+    },
+    "en": {
+      "background": "A metal-truss roof joins four halls and provides the clearest landmark among the stalls.",
+      "photo": "At the crossing, point the camera upward and ask permission before photographing stallholders."
+    },
+    "zh": {
+      "background": "金属桁架屋顶连接四座市场馆，是在摊位间找方向最清楚的参照。",
+      "photo": "在中央交汇处向上拍屋顶，拍摊主前先征得同意。"
+    }
+  },
+  "parque-caldas": {
+    "es": {
+      "background": "La instalación de la estatua en 1911 cambió el nombre del antiguo Parque de Sucre y dio al lugar su referencia central.",
+      "photo": "Encuadra la estatua desde un sendero con las ramas altas como marco."
+    },
+    "en": {
+      "background": "The 1911 installation of the statue renamed the former Sucre Park and gave it a central landmark.",
+      "photo": "Frame the statue from a path, using high branches as a natural border."
+    },
+    "zh": {
+      "background": "1911 年立起卡尔达斯雕像后，昔日苏克雷公园更名，雕像也成了园内地标。",
+      "photo": "从小径拍雕像，用高处的枝叶作框景。"
+    }
+  },
+  "parque-los-fundadores": {
+    "es": {
+      "background": "Las columnas de mármol negro convirtieron la antigua Plaza de los Niños en un espacio donde se recuerda la fundación de la ciudad.",
+      "photo": "Desde un extremo, alinea las columnas para captar su repetición sin ocupar la zona de paso."
+    },
+    "en": {
+      "background": "The black marble columns turned the former Children’s Square into a place that commemorates the city’s founding.",
+      "photo": "From one end, line up the columns to capture their repetition while keeping the walkway clear."
+    },
+    "zh": {
+      "background": "黑色大理石纪念柱让昔日的儿童广场成为纪念城市创立的公共空间。",
+      "photo": "从一端拍纪念柱的重复排列，同时给步行者留出通道。"
+    }
+  },
+  "parque-cristo-rey": {
+    "es": {
+      "background": "Las araucarias, el pavimento y la fuente componen un paseo junto a la iglesia. El homenaje a Champagnat añade un vínculo con la historia marista.",
+      "photo": "Desde el paseo, usa la fuente como primer plano y las araucarias como fondo."
+    },
+    "en": {
+      "background": "Araucarias, paving and a fountain form a promenade by the church. The tribute to Champagnat connects the park with Marist history.",
+      "photo": "Use the fountain as foreground and the araucarias as background from the promenade."
+    },
+    "zh": {
+      "background": "南洋杉、铺地和喷泉在教堂旁形成步行空间，园内对尚帕尼亚的纪念连接着圣母小昆仲会的历史。",
+      "photo": "从步道用喷泉作前景、南洋杉作背景。"
+    }
+  },
+  "museo-universidad-caldas": {
+    "es": {
+      "background": "El centro cultural Rogelio Salmona reúne colecciones universitarias de varios campos. La visita cambia según las muestras instaladas en cada sala.",
+      "photo": "Fotografía el acceso del centro cultural y consulta las reglas de la muestra antes de usar la cámara en sala."
+    },
+    "en": {
+      "background": "Rogelio Salmona Cultural Centre brings university collections from several fields together. The visit changes with the exhibits in each gallery.",
+      "photo": "Photograph the entrance to the cultural centre and check exhibition rules before using a camera inside."
+    },
+    "zh": {
+      "background": "罗赫略·萨尔莫纳文化中心汇集大学不同学科的收藏，各展厅的参观重点随当期展览而变化。",
+      "photo": "可以先拍文化中心入口，进展厅后按当期展览的提示拍摄。"
+    }
+  },
+  "museo-samoga": {
+    "es": {
+      "background": "El museo y el observatorio son dos actividades del mismo complejo universitario. Los módulos permiten probar conceptos de percepción, física y juego antes de una sesión astronómica programada.",
+      "photo": "Desde el frente de Palogrande, identifica el acceso y fotografía el exterior; en una sesión, sigue las indicaciones del equipo."
+    },
+    "en": {
+      "background": "The museum and observatory share one university complex. Hands-on exhibits cover perception, physics and games before a scheduled astronomy session.",
+      "photo": "Identify and photograph the entrance from the Palogrande side. Follow staff instructions during a session."
+    },
+    "zh": {
+      "background": "科学馆与天文台属于同一个大学场馆。可先通过互动展项体验感知、物理和游戏，再参加预约的天文活动。",
+      "photo": "从帕洛格兰德一侧找入口并拍外观，参加场次时按工作人员提示操作。"
+    }
+  },
+  "banco-republica-centro-cultural": {
+    "es": {
+      "background": "La biblioteca y las salas de exposición reúnen lectura y programación cultural junto a la Plaza Bolívar.",
+      "photo": "Haz la foto de fachada desde la Carrera 23. En biblioteca y salas, respeta los avisos de cada espacio."
+    },
+    "en": {
+      "background": "The library and exhibition rooms bring reading and cultural programmes together close to Bolívar Square.",
+      "photo": "Take the façade photograph from Carrera 23. Follow the signs in the library and exhibition rooms."
+    },
+    "zh": {
+      "background": "图书阅览与展览活动集中在玻利瓦尔广场附近的同一处文化中心。",
+      "photo": "在 23 号路拍外立面，图书馆与展厅内按各空间的提示拍摄。"
+    }
+  },
+  "termales-tierra-viva": {
+    "es": {
+      "background": "El establecimiento reúne piscinas, restaurante y alojamiento en Gallinazo. La distribución escalonada hace visible la relación entre la zona de baño y la ladera.",
+      "photo": "Desde una zona seca junto a las piscinas, incorpora la vegetación del borde y evita incluir a bañistas de cerca."
+    },
+    "en": {
+      "background": "The Gallinazo property brings pools, a restaurant and accommodation together. The varying levels reveal how the bathing area fits the slope.",
+      "photo": "From a dry poolside area, include the edge planting and avoid close-ups of bathers."
+    },
+    "zh": {
+      "background": "加利纳索的这处温泉把池区、餐厅和住宿设在同一园区，错层布局顺着山坡展开。",
+      "photo": "从干燥的池边拍一段绿植和池水，避免近距离拍到其他泡汤游客。"
+    }
+  },
+  "termales-el-otono": {
+    "es": {
+      "background": "El complejo hotelero reúne hospedaje y piscinas en la antigua vía al Nevado. Sus corredores y jardines ordenan la transición entre habitaciones y zonas termales.",
+      "photo": "Desde el paseo del jardín, usa los postes de colores para enmarcar la pendiente al fondo."
+    },
+    "en": {
+      "background": "The hotel combines rooms and pools on the old road to Nevado del Ruiz. Galleries and gardens connect the accommodation and bathing areas.",
+      "photo": "From the garden walk, use the coloured posts to frame the slope behind the hotel."
+    },
+    "zh": {
+      "background": "酒店在通往鲁伊斯雪山的旧公路旁把住宿和温泉相连，回廊与花园是客房区过渡到泡汤区的空间。",
+      "photo": "沿花园步道，用彩色柱子框住后方山坡。"
+    }
+  },
+  "termales-del-ruiz": {
+    "es": {
+      "background": "El hotel se encuentra en la zona amortiguadora del parque nacional. La piedra junto a las piscinas y la vegetación de altura le dan su carácter de refugio de montaña.",
+      "photo": "El vapor sobre el agua se distingue mejor con un fondo oscuro. Mantén la cámara en un tramo seco."
+    },
+    "en": {
+      "background": "The hotel lies in the national park’s buffer zone. Poolside stone and highland vegetation give it the character of a mountain refuge.",
+      "photo": "Steam is easiest to see against a dark background. Keep the camera on dry ground."
+    },
+    "zh": {
+      "background": "酒店位于国家公园缓冲区。池边石材与高山植被让这里呈现山地旅馆的特征。",
+      "photo": "用深色背景衬出池面蒸汽，拿相机时站在干燥地面。"
+    }
+  },
+  "brisas-kumanday": {
+    "es": {
+      "background": "Brisas articula el ingreso a un área protegida en la que el páramo y el relieve volcánico se observan desde un corredor vehicular controlado.",
+      "photo": "Encuadra el letrero del parque y la vegetación desde el espacio autorizado. En carretera, fotografía solo en las paradas indicadas."
+    },
+    "en": {
+      "background": "Brisas controls access to protected páramo and volcanic terrain along a designated vehicle corridor.",
+      "photo": "Frame the park sign and vegetation from the authorised area. Take photographs along the road only at designated stops."
+    },
+    "zh": {
+      "background": "布里萨斯是保护区的管控入口，游客沿指定车行线路观察高山草甸和火山地貌。",
+      "photo": "从允许停留的位置拍公园标识和植被。车行沿线只在指定停靠点下车拍照。"
+    }
+  },
+  "hacienda-venecia": {
+    "es": {
+      "background": "La casa de finca, las galerías y los cafetales pertenecen al mismo paisaje productivo. El recorrido explica cómo el cultivo y el beneficio del grano dan forma al lugar.",
+      "photo": "Desde el sendero autorizado, encuadra las hileras de cafetos en diagonal; pide permiso antes de fotografiar a quienes trabajan."
+    },
+    "en": {
+      "background": "The farmhouse, galleries and coffee fields belong to the same working landscape. The tour explains how growing and processing coffee shape the property.",
+      "photo": "From the authorised path, frame the coffee rows diagonally and ask permission before photographing workers."
+    },
+    "zh": {
+      "background": "庄园主屋、回廊与咖啡田同属一片生产景观。导览会讲清种植和加工怎样塑造庄园布局。",
+      "photo": "在允许通行的小径上斜拍成行的咖啡树，拍摄工作人员前先征得同意。"
+    }
+  }
+}

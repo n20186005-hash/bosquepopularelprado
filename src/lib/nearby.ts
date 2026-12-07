@@ -54,9 +54,26 @@ export const copy = {
 
 export const guideUrl = 'https://feriademanizales.gov.co/wp-content/uploads/2025/12/Guia-de-Viaje-MZL-31-12-25-1.pdf';
 
+const mapNames: Record<string, string> = {
+  'estacion-ferrocarril': 'Antigua Estación del Ferrocarril, Universidad Autónoma de Manizales',
+  'estacion-antigua-cable': 'Universidad Nacional sede El Cable, antigua estación del cable aéreo',
+  'torre-de-chipre': 'Torre Panorámica de Chipre, Parque Observatorio',
+  'parque-la-enea': 'Parque La Enea, El Sembrador',
+  'museo-samoga': 'Museo Interactivo Samoga, Estadio Palogrande',
+  'brisas-kumanday': 'Centro de Visitantes Brisas, Parque Nacional Natural Los Nevados',
+  'catedral-manizales': 'Catedral Basílica Metropolitana Nuestra Señora del Rosario',
+};
+
+function mapDestination(place: Place) {
+  return [mapNames[place.slug] ?? place.name.es, place.address, place.locality ?? 'Manizales', 'Caldas, Colombia'].join(', ');
+}
+
 export function placeMap(place: Place) {
-  const query = [place.name.es.split(/ y | \(| · /)[0], place.address, place.locality ?? 'Manizales', 'Caldas, Colombia'].join(', ');
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapDestination(place))}`;
+}
+
+export function placeDirections(place: Place) {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapDestination(place))}`;
 }
 
 export function nearbyAlternates(path: string): Record<string, string> {

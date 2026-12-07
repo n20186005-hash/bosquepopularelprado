@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
-import { copy, places, type Place } from '@/lib/nearby';
+import { copy, excursionCopy, places, type Place } from '@/lib/nearby';
 
 export const contentWidth = 'max-w-6xl mx-auto px-4 sm:px-6';
 export const guideHeading = 'font-display text-3xl sm:text-4xl font-semibold';
@@ -29,6 +29,15 @@ export function NearbyPreview({ locale }: { locale: Locale }) {
       <h2 className={guideHeading}>{t.nearby}</h2>
       <p className="text-[var(--text-secondary)]">{t.summary}</p>
       <NearbyLinks locale={locale} items={places.slice(0, 3)} />
+      <div className="space-y-2">
+        <h3 className="font-display text-xl font-semibold">{excursionCopy[locale].title}</h3>
+        <ul className="flex flex-wrap gap-x-5 gap-y-2">
+          {['termales-tierra-viva', 'brisas-kumanday', 'hacienda-venecia'].map((slug) => {
+            const place = places.find((item) => item.slug === slug);
+            return place && <li key={slug}><Link className="underline" href={`/${locale}/nearby/${slug}`}>{place.name[locale]}</Link></li>;
+          })}
+        </ul>
+      </div>
       <Link className="inline-block font-semibold underline" href={`/${locale}/nearby`}>{t.all}</Link>
     </section>
   );
