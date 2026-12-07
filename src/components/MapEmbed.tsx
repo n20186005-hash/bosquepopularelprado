@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const labels = useTranslations('accessibility');
   const mapsUrl = "https://maps.app.goo.gl/FAUESAB3M5EqyrrQ8";
 
   return (
@@ -33,7 +34,7 @@ export default function MapEmbed() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Bosque Popular El Prado"
+            title={labels('mapFrame')}
           />
         </div>
 

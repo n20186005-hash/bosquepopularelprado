@@ -1,4 +1,12 @@
 {
+  "accessibility": {
+    "language": "切换语言",
+    "theme": "切换明暗主题",
+    "closePhoto": "关闭照片预览",
+    "previousPhoto": "上一张照片",
+    "nextPhoto": "下一张照片",
+    "mapFrame": "打开谷歌地图，查看埃尔普拉多人民森林"
+  },
   "meta": {
     "title": "Bosque Popular El Prado 埃尔普拉多人民森林 | 哥伦比亚曼尼萨莱斯城市公园",
     "description": "探索 Bosque Popular El Prado（埃尔普拉多人民森林），位于哥伦比亚曼尼萨莱斯的城市绿洲，感受自然之美与城市休闲的完美结合。"
@@ -18,6 +26,7 @@
     "reviewCount": "6,933+",
     "hours": "免费入场 | 市政公园",
     "openMaps": "获取地图导航",
+    "downloadMap": "🗺️ 下载官方地图",
     "viewGuide": "查看游览指南",
     "viewActivities": "🎉 查看今日活动"
   },
@@ -73,7 +82,8 @@
     "supplementsTitle": "交通指引",
     "supplements": [
       "自驾/打车：在曼尼萨莱斯市内可轻松到达。",
-      "公共交通：可乘坐市内公交至附近，后步行到达。"
+      "公共交通：可乘坐市内公交至附近，后步行到达。",
+      "拍照准备：出发前给手机或相机充好电，方便拍摄林间小径和公园风光。"
     ],
     "scheduleTitle": "🗓️ 推荐行程安排（建议游玩 1-2 小时）",
     "scheduleItems": [
@@ -255,19 +265,19 @@
         "name": "María González",
         "date": "3周前",
         "rating": 5,
-        "text": "Un lugar encantador para disfrutar de la naturaleza."
+        "text": "很适合亲近自然的地方。"
       },
       {
         "name": "John Smith",
         "date": "半年多前",
         "rating": 5,
-        "text": "A charming city park. Great for family trips."
+        "text": "很有魅力的城市公园，适合全家一起出游。"
       },
       {
         "name": "Ana Silva",
         "date": "2个月前",
         "rating": 4,
-        "text": "Hermoso parque con buen ambiente. Muy recomendado."
+        "text": "公园漂亮，氛围也好，很推荐。"
       },
       {
         "name": "张伟",
@@ -279,13 +289,13 @@
         "name": "Roberto Pérez",
         "date": "3个月前",
         "rating": 5,
-        "text": "Excelente lugar para disfrutar del aire libre y hacer ejercicio."
+        "text": "适合到户外放松和运动。"
       },
       {
         "name": "Emma Wilson",
         "date": "2个月前",
         "rating": 5,
-        "text": "A must-visit place in Manizales! The park is beautiful."
+        "text": "来曼尼萨莱斯值得到访，公园很漂亮。"
       }
     ]
   },

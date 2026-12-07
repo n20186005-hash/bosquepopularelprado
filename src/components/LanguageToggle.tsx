@@ -1,6 +1,6 @@
 'use client';
 
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { useParams } from 'next/navigation';
 import { useRouter, usePathname, routing } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
@@ -13,6 +13,7 @@ const labels: Record<string, string> = {
 
 export default function LanguageToggle() {
   const locale = useLocale();
+  const t = useTranslations('accessibility');
   const pathname = usePathname();
   const router = useRouter();
   const { slug } = useParams<{ slug?: string }>();
@@ -50,7 +51,7 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label="Switch language"
+        aria-label={t('language')}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -71,6 +72,8 @@ export default function LanguageToggle() {
           {routing.locales.map((loc) => (
             <button
               key={loc}
+              lang={loc}
+              aria-current={loc === locale ? true : undefined}
               onClick={() => handleLanguageChange(loc)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors block"
               style={{

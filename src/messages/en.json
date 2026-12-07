@@ -1,4 +1,12 @@
 {
+  "accessibility": {
+    "language": "Switch language",
+    "theme": "Toggle theme",
+    "closePhoto": "Close photo preview",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "mapFrame": "Google Maps for Bosque Popular El Prado"
+  },
   "meta": {
     "title": "Bosque Popular El Prado | City Park in Manizales, Colombia",
     "description": "Explore Bosque Popular El Prado, an urban oasis in Manizales, Colombia, and experience the perfect blend of nature and city life."
@@ -257,13 +265,13 @@
         "name": "María González",
         "date": "3 weeks ago",
         "rating": 5,
-        "text": "Un lugar encantador para disfrutar de la naturaleza."
+        "text": "A lovely place to enjoy nature."
       },
       {
         "name": "Ana Silva",
         "date": "2 months ago",
         "rating": 4,
-        "text": "Hermoso parque con buen ambiente. Muy recomendado."
+        "text": "A beautiful park with a pleasant atmosphere. Highly recommended."
       },
       {
         "name": "Emma Wilson",
@@ -275,7 +283,7 @@
         "name": "Roberto Pérez",
         "date": "3 months ago",
         "rating": 5,
-        "text": "Excelente lugar para disfrutar del aire libre y hacer ejercicio."
+        "text": "A great place to enjoy the outdoors and get some exercise."
       },
       {
         "name": "Li Xiaoming",
