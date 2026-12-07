@@ -11,8 +11,6 @@ import { copy, guideFaq, guideUrl, nearbyAlternates, placeMap, places, routeNote
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return places.map(({ slug }) => ({ slug }));
 }
