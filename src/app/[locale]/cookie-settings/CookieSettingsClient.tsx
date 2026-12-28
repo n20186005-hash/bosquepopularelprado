@@ -57,30 +57,24 @@ export default function CookieSettingsClient() {
   const locale = useLocale();
   const homeHref = locale === 'zh' ? '/zh' : `/${locale}`;
 
-  const [analytics, setAnalytics] = useState(false);
   const [preferences, setPreferences] = useState(true);
-  const [marketing, setMarketing] = useState(false);
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
     try {
       const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.preferences) setPreferences(true);
-      if (prefs.marketing) setMarketing(true);
+      if (typeof prefs.preferences === 'boolean') setPreferences(prefs.preferences);
     } catch {}
   }, []);
 
   function handleSave() {
-    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, preferences, marketing }));
+    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics: false, preferences, marketing: false }));
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
 
   function handleRejectAll() {
-    setAnalytics(false);
     setPreferences(false);
-    setMarketing(false);
     localStorage.setItem('cookiePrefs', JSON.stringify({ analytics: false, preferences: false, marketing: false }));
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
@@ -123,8 +117,9 @@ export default function CookieSettingsClient() {
                 key={i}
                 label={t('analytics.title')}
                 description={t('analytics.description')}
-                enabled={analytics}
-                onToggle={() => setAnalytics(!analytics)}
+                enabled={false}
+                onToggle={() => {}}
+                locked={true}
                 badge={item.status}
               />
             ))
@@ -149,8 +144,9 @@ export default function CookieSettingsClient() {
                 key={i}
                 label={t('marketing.title')}
                 description={t('marketing.description')}
-                enabled={marketing}
-                onToggle={() => setMarketing(!marketing)}
+                enabled={false}
+                onToggle={() => {}}
+                locked={true}
                 badge={item.status}
               />
             ))

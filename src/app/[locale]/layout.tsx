@@ -3,7 +3,9 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
-import { getBaseUrl, getAdsenseClientId } from '@/lib/env';
+import { getBaseUrl } from '@/lib/env';
+
+const adsenseClientId = 'ca-pub-9279583389810634';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -83,8 +85,7 @@ export default async function LocaleLayout({
   return (
     <html lang={langMap[locale] || 'zh-CN'} suppressHydrationWarning>
       <head>
-        <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${getAdsenseClientId()}`} crossOrigin="anonymous" />
-        <meta name="google-adsense-account" content={getAdsenseClientId()} />
+        <meta name="google-adsense-account" content={adsenseClientId} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -130,6 +131,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="min-h-screen">
+        <template data-src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClientId}`} />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

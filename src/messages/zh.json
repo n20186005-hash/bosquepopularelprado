@@ -353,11 +353,11 @@
       },
       {
         "heading": "2. 我们如何使用您的信息",
-        "content": "我们使用收集到的信息用于：改善网站内容和用户体验、分析流量和使用模式、回应请求，以及遵守我们的法律义务。"
+        "content": "我们使用收集到的信息来改善网站、回应请求及履行法律义务。"
       },
       {
         "heading": "3. 第三方服务",
-        "content": "我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。"
+        "content": "本网站使用谷歌地图提供嵌入式地图，并使用 Unsplash 提供部分图片。这些服务各有自己的隐私政策。本网站目前未启用 Google Analytics，也未投放广告。"
       },
       {
         "heading": "4. 您的权利",
@@ -444,23 +444,23 @@
     },
     "analytics": {
       "title": "分析型 Cookie",
-      "description": "它们通过收集匿名使用数据，帮助我们了解访客如何与我们的网站交互。",
+      "description": "本网站目前未启用 Google Analytics。",
       "items": [
         {
           "name": "Google Analytics",
-          "status": "激活",
-          "description": "它会收集访客如何使用我们网站的匿名信息。"
+          "status": "停用",
+          "description": "本网站目前未启用 Google Analytics。"
         }
       ]
     },
     "marketing": {
       "title": "营销 Cookie",
-      "description": "它们用于展示相关广告并衡量广告活动的有效性。",
+      "description": "本网站目前未启用个性化广告。",
       "items": [
         {
           "name": "个性化广告",
           "status": "停用",
-          "description": "它可以根据你的兴趣为你展示相关的广告。"
+          "description": "本网站目前未启用个性化广告。"
         }
       ]
     },

@@ -353,11 +353,11 @@
       },
       {
         "heading": "2. Cómo Utilizamos su Información",
-        "content": "Utilizamos la información recopilada para: mejorar el contenido del sitio web y la experiencia del usuario, analizar el tráfico y los patrones de uso, responder a solicitudes y cumplir con nuestras obligaciones legales."
+        "content": "Utilizamos la información recopilada para mejorar el sitio, responder a solicitudes y cumplir con nuestras obligaciones legales."
       },
       {
         "heading": "3. Servicios de Terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Este sitio utiliza Google Maps para los mapas integrados y Unsplash para algunas imágenes. Estos servicios tienen sus propias políticas de privacidad. Actualmente, el sitio no utiliza Google Analytics ni muestra anuncios."
       },
       {
         "heading": "4. Sus Derechos",
@@ -444,23 +444,23 @@
     },
     "analytics": {
       "title": "Cookies de Análisis",
-      "description": "Nos ayudan a comprender cómo interactúan los visitantes con nuestro sitio web mediante la recopilación de datos de uso anónimos.",
+      "description": "Google Analytics está desactivado en este sitio.",
       "items": [
         {
           "name": "Google Analytics",
-          "status": "Activo",
-          "description": "Recopila información anónima sobre cómo los visitantes utilizan nuestro sitio web."
+          "status": "Inactivo",
+          "description": "Google Analytics está desactivado en este sitio."
         }
       ]
     },
     "marketing": {
       "title": "Cookies de Marketing",
-      "description": "Se utilizan para mostrar anuncios relevantes y medir la efectividad de las campañas publicitarias.",
+      "description": "Los anuncios personalizados están desactivados en este sitio.",
       "items": [
         {
           "name": "Anuncios Personalizados",
           "status": "Inactivo",
-          "description": "Puede mostrarle anuncios relevantes basados en sus intereses."
+          "description": "Los anuncios personalizados están desactivados en este sitio."
         }
       ]
     },

@@ -353,11 +353,11 @@
       },
       {
         "heading": "2. How We Use Your Information",
-        "content": "We use the collected information to: improve website content and user experience, analyze traffic and usage patterns, respond to requests, and comply with our legal obligations."
+        "content": "We use the collected information to improve the site, respond to requests, and comply with our legal obligations."
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "This site uses Google Maps for embedded maps and Unsplash for some images. These services have their own privacy policies. The site does not currently use Google Analytics or serve ads."
       },
       {
         "heading": "4. Your Rights",
@@ -444,23 +444,23 @@
     },
     "analytics": {
       "title": "Analytics Cookies",
-      "description": "They help us understand how visitors interact with our website by collecting anonymous usage data.",
+      "description": "Google Analytics is currently disabled on this site.",
       "items": [
         {
           "name": "Google Analytics",
-          "status": "Active",
-          "description": "It collects anonymous information about how visitors use our website."
+          "status": "Inactive",
+          "description": "Google Analytics is currently disabled on this site."
         }
       ]
     },
     "marketing": {
       "title": "Marketing Cookies",
-      "description": "They are used to show relevant advertisements and measure the effectiveness of ad campaigns.",
+      "description": "Personalized ads are currently disabled on this site.",
       "items": [
         {
           "name": "Personalized Ads",
           "status": "Inactive",
-          "description": "It can show you relevant ads based on your interests."
+          "description": "Personalized ads are currently disabled on this site."
         }
       ]
     },

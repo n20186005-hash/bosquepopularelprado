@@ -8,6 +8,7 @@
     "binding": "ASSETS",
     "directory": ".open-next/assets"
   },
+  "previews": {},
   "observability": {
     "enabled": true
   }
