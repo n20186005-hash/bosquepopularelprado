@@ -38,6 +38,12 @@ export default async function HomePage({
         <Reviews />
         <FAQ />
         <MapEmbed />
+        <div className="mx-auto max-w-6xl px-4 py-5">
+          <a className="flex min-h-12 items-center justify-center rounded-xl bg-nature-700 px-4 py-3 text-center text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current sm:w-fit"
+            href={`/${locale}/manizales-travel-map`}>
+            {({ zh: '马尼萨莱斯五条路线地图', en: 'Manizales map of five routes', es: 'Mapa de cinco rutas por Manizales' })[locale]} →
+          </a>
+        </div>
         <NearbyPreview locale={locale} />
       </main>
       <Footer />

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" width="620" height="560">
+<title>Manizales · Caldas</title>
+<defs>
+ <g id="tree" stroke="#477662" stroke-width="3" fill="#cedfc7"><path d="M0 0Q-29 4 -9 -31Q2 -58 12 -26Q27 3 0 0Z"/><path d="M0 10V-22M0-7L-8-15"/></g>
+</defs>
+<rect width="620" height="560" fill="#fff8e8" rx="22"/>
+<path fill="#e0ebd3" d="M0 370Q63 318 120 368T225 460T404 560H22Q0 560 0 538ZM300 0Q391 40 431 92T620 299V22Q620 0 598 0Z"/>
+<g stroke="#b6cca7" fill="none" stroke-width="2">
+<path transform="translate(0 0)" d="M0 377Q75 328 135 399T352 560M360 0Q410 40 465 74T620 225"/>
+<path transform="translate(0 14)" d="M0 377Q75 328 135 399T352 560M360 0Q410 40 465 74T620 225"/>
+<path transform="translate(0 28)" d="M0 377Q75 328 135 399T352 560M360 0Q410 40 465 74T620 225"/>
+</g>
+<g font-family="sans-serif" font-size="23" font-weight="bold" fill="#364f46">
+<text x="29" y="32">Chipre</text><text x="176" y="249">Centro</text><text x="300" y="332">El Cable</text>
+<text x="275" y="449">Bosque Popular</text><text x="34" y="537">Venecia</text><text x="572" y="39">N</text><path d="M581 48L568 87L581 79L594 87Z"/>
+</g>
+<use href="#tree" x="504" y="120"/><use href="#tree" x="536" y="131"/><use href="#tree" x="499" y="503"/>
+<path d="M25 241q12-12 24 0t24 0m-48 10q12-12 24 0t24 0" fill="none" stroke="#4c89aa" stroke-width="4"/>
+<g stroke="#805938" fill="#f4cd86" stroke-width="3"><path d="M274 142V93L286 62L296 93V112H328V93L339 62L350 93V142Z"/><path d="M304 142V128Q312 113 320 128V142Z" fill="#fff8e8"/></g>
+<g transform="translate(156 468) rotate(35)" stroke="#854720" stroke-width="4"><ellipse rx="18" ry="30" fill="#cf9661"/><path d="M0-29C-17-6 15 4 0 29" fill="none"/></g>
+<path d="M220 148Q193 163 200 195L254 201" stroke="#933c2c" stroke-width="6" stroke-dasharray="9 7" fill="none"/>
+<path d="M451 147Q552 240 480 403Q535 401 567 449" stroke="#176349" stroke-width="6" stroke-dasharray="9 7" fill="none"/>
+<path d="M99 204L73 135Q45 94 51 65" stroke="#185e96" stroke-width="6" stroke-dasharray="9 7" fill="none"/>
+<path d="M360 277L414 292Q443 374 480 403" stroke="#663a88" stroke-width="6" stroke-dasharray="9 7" fill="none"/>
+<path d="M163 103Q126 213 129 290T51 485" stroke="#824810" stroke-width="6" stroke-dasharray="9 7" fill="none"/>
+<g font-family="sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="white">
+<g transform="translate(220 148)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#933c2c" stroke="#fff" stroke-width="2"/><text y="8">1</text></g>
+<g transform="translate(200 195)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#933c2c" stroke="#fff" stroke-width="2"/><text y="8">2</text></g>
+<g transform="translate(254 201)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#933c2c" stroke="#fff" stroke-width="2"/><text y="8">3</text></g>
+<g transform="translate(451 147)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#176349" stroke="#fff" stroke-width="2"/><text y="8">4</text></g>
+<g transform="translate(480 403)"><rect x="-38" y="-21" width="76" height="42" rx="21" fill="#176349" stroke="#663a88" stroke-width="5"/><text y="8">5/12</text></g>
+<g transform="translate(567 449)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#176349" stroke="#fff" stroke-width="2"/><text y="8">6</text></g>
+<g transform="translate(99 204)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#185e96" stroke="#fff" stroke-width="2"/><text y="8">7</text></g>
+<g transform="translate(73 135)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#185e96" stroke="#fff" stroke-width="2"/><text y="8">8</text></g>
+<g transform="translate(51 65)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#185e96" stroke="#fff" stroke-width="2"/><text y="8">9</text></g>
+<g transform="translate(360 277)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#663a88" stroke="#fff" stroke-width="2"/><text y="8">10</text></g>
+<g transform="translate(414 292)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#663a88" stroke="#fff" stroke-width="2"/><text y="8">11</text></g>
+
+<g transform="translate(163 103)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#824810" stroke="#fff" stroke-width="2"/><text y="8">13</text></g>
+<g transform="translate(129 290)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#824810" stroke="#fff" stroke-width="2"/><text y="8">14</text></g>
+<g transform="translate(51 485)"><rect x="-21" y="-21" width="42" height="42" rx="21" fill="#824810" stroke="#fff" stroke-width="2"/><text y="8">15</text></g>
+</g></svg>

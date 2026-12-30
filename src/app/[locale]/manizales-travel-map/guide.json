@@ -1,0 +1,287 @@
+{
+  "zh": {
+    "title": "马尼萨莱斯地图：从普拉多公园到咖啡山坡",
+    "seo": "马尼萨莱斯旅行地图｜普拉多公园与五条主题路线",
+    "description": "对照马尼萨莱斯地图挑一条路线，查阅普拉多公园、奇普雷观景台与咖啡庄园的接驳、停留和预约建议。",
+    "area": "哥伦比亚 · 卡尔达斯省",
+    "intro": "马尼萨莱斯山路起伏。想全程步行就逛老城，带孩子就先看老索道，再坐车去公园。想看云雾林，先查下午导览；想下乡喝咖啡，先约返程。这里地处内陆，水景线串起喷泉与奇普雷山脊。每天选一条即可。",
+    "index": "沿途站次",
+    "caption": "上北下南，按区示意，非等比例导航。编号对应下方站次。",
+    "time": "从第一站起计。接驳与停留是规划预留时间，非班次。总时长包含休息和文中所列返程。",
+    "tips": "行前准备",
+    "faq": "常见问题",
+    "check": "查开放与预约",
+    "nearby": "周边景点指南",
+    "park": "普拉多大众公园 · Bosque Popular El Prado",
+    "routes": [
+      {
+        "name": "老城人文步行",
+        "total": "1.5–2 小时",
+        "lead": "适合喜欢建筑的人。从省政府走向教堂，三处都能从公共空间免费欣赏。",
+        "visits": [
+          "上午从第21大道出发，留20分钟看立面窗列。只看外观，无需预约。",
+          "步行5–10分钟至广场，停25分钟。从广场边缘找一个能同时看清两座建筑的位置，自由进入。",
+          "穿过广场约5分钟，午前留30–40分钟看尖塔。外观免票，礼拜时保持安静。"
+        ],
+        "advice": "想登 Corredor Polaco，先向导览处确认场次、费用和楼梯要求，另留时间。只看街景不必订团。"
+      },
+      {
+        "name": "东部云雾林",
+        "total": "7–9 小时",
+        "lead": "适合爱看植物的人。由东北林地经公园前往通往马格达莱纳的公路，分两段乘车。",
+        "visits": [
+          "早上开门后留60–75分钟，在开放区域找凤梨科植物。一般入园免费，绳索活动另询。",
+          "打车预留25–45分钟，上午后段沿公共绿地散步45–60分钟，免费自助。午饭后再出发。",
+          "打车预留15–30分钟，下午给付费导览留2–3小时。选含竹构展馆的行程，看瓜多竹怎样撑起屋顶。"
+        ],
+        "advice": "先问保护区午后是否发团及节假日后休息安排。无场次就止于公园。约好司机回市中心，预留35–60分钟。"
+      },
+      {
+        "name": "喷泉与奇普雷山脊",
+        "total": "2–3 小时",
+        "lead": "适合拍照。下午从市中心西侧乘车上坡，再沿山脊往北。",
+        "visits": [
+          "午后留25–35分钟，沿公共步道看水滴形广场。无需门票，喷泉停喷时可拍地面曲线。",
+          "打车上坡预留10–20分钟，趁光线好留30–45分钟看山谷。路旁眺望免费，上塔另购票。",
+          "沿十月十二日大道往北步行10–20分钟，天黑前留30–40分钟看雕塑剪影。外侧免费，入内先查门禁。"
+        ],
+        "advice": "先看能见度再问塔楼末次入场，雾大就省下票钱。雨天别靠近湿滑边缘。"
+      },
+      {
+        "name": "亲子寻索道",
+        "total": "2.5–4 小时",
+        "lead": "带孩子在 El Cable 找旧索道的线索，再乘车去公园活动。",
+        "visits": [
+          "上午从桑坦德大道开始，花20分钟找老站屋檐下的三角形。街边免费参观，不进入教学区。",
+          "步行5–10分钟至公园，留20–30分钟找塔架交叉斜撑。地面观看免费，请勿攀爬。",
+          "打车预留15–30分钟。午前留75–105分钟在免费绿地休息玩耍，远离自行车和机动车赛道。"
+        ],
+        "advice": "无需购买公园套票。想游泳，出发前另问泳池开放、儿童要求与费用，未确认就只玩草地。"
+      },
+      {
+        "name": "从市集到咖啡乡间",
+        "total": "6–8 小时",
+        "lead": "想了解农产从哪里来，就从市集经百年大道一带往西南下山，最后返回市区。",
+        "visits": [
+          "上午留45–60分钟看看当季果摊，逛摊不需预约，买水果另付。拍人像前先征得同意。",
+          "乘车预留15–25分钟，近中午在百年大道停20分钟，看看圆拱外墙。这是下山前的集合点，外观免费。",
+          "午饭后包车预留35–60分钟到庄园集合处，参加约2.5小时的付费咖啡导览，看加工再品饮。"
+        ],
+        "advice": "先与庄园约定下午场、语言和最后一段接送。回市区另留45–75分钟。约不到就留在城里，别自行进入种植区。"
+      }
+    ],
+    "notes": [
+      "工作日上午避开周末人潮。遇雨先走老城，雷雨时进室内，林道和山脊留到天气转好。",
+      "出发前按国籍查护照、签证要求，离线保存保险、预约与返程地址。手机备好数据套餐和适合 A/B 型插座的插头。",
+      "备少量哥伦比亚比索支付市集和短程车费，刷卡先问。请住处协助叫车，提前谈好等候费。市集收好手机，紧急情况拨123。"
+    ],
+    "questions": [
+      [
+        "只有两小时怎么选？",
+        "走第一线，三站都在广场一带。若排队登塔就赶不上，改看教堂外观。"
+      ],
+      [
+        "普拉多公园每天都能去吗？",
+        "市府公布过每日开放安排，临时赛事可能影响分区。当天先核实入口公告，公共绿地免费不代表泳池同步开放。"
+      ],
+      [
+        "没车能带孩子去吗？",
+        "可以。第四线前两站步行，老车站是历史建筑。到公园另叫车，带婴儿车时先确认后备箱空间。"
+      ],
+      [
+        "能把森林和咖啡导览放在同一天吗？",
+        "建议分日。第二线终点在城东，庄园在西南，两场导览都要预留集合时间，跨城容易误点。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Manizales map from Bosque Popular El Prado to coffee country",
+    "seo": "Manizales travel map • Five routes around Bosque Popular El Prado",
+    "description": "Choose a Manizales route with stop times, transfers and booking tips for Bosque Popular El Prado, the Chipre ridge and a coffee farm.",
+    "area": "Caldas · Colombia",
+    "intro": "For a day on foot, stay in the historic centre. With children, pair the old cable station with a ride to the park. Check the afternoon forest tour before heading east or secure a ride back before visiting the coffee farm. Here in the inland Andes, fountains and the Chipre ridge make up the water and views route. Pick one route per day.",
+    "index": "Stops in travel order",
+    "caption": "North is up. This sketch groups stops by area, not to scale. Match the numbers to the lists below.",
+    "time": "Start the clock at the first stop. Transfers and visits are planning allowances. Totals include breaks and any return specified.",
+    "tips": "Before you leave",
+    "faq": "Common questions",
+    "check": "Check access and bookings",
+    "nearby": "Nearby guides",
+    "park": "Bosque Popular El Prado",
+    "routes": [
+      {
+        "name": "Historic centre on foot",
+        "total": "1½–2 hours",
+        "lead": "For architecture lovers. Walk from the government building towards the cathedral. All three exterior views are free.",
+        "visits": [
+          "Start on Carrera 21 in the morning. Spend 20 minutes tracing the rows of windows from outside. No booking.",
+          "Walk 5–10 minutes to the public square. Allow 25 minutes to find a viewpoint at the edge that frames both buildings. Open access.",
+          "Cross the square in about 5 minutes. Allow 30–40 minutes before lunch for the spires. No exterior ticket. Keep quiet during worship."
+        ],
+        "advice": "For the Corredor Polaco ascent, check tour times, fees and stairs first and add time. You can explore the street independently."
+      },
+      {
+        "name": "Cloud forest in the east",
+        "total": "7–9 hours",
+        "lead": "For plant lovers. Ride in two stages from the northeastern forest through the park to the road towards Magdalena.",
+        "visits": [
+          "Allow 60–75 minutes after morning opening to spot bromeliads in open areas. General admission is free. Ask separately about rope activities.",
+          "Allow 25–45 minutes by taxi. Spend 45–60 minutes late in the morning walking the public lawns for free. Break for lunch.",
+          "Allow 15–30 minutes by taxi and 2–3 hours for a paid afternoon tour. Choose one with the pavilion to see how guadua bamboo carries the roof."
+        ],
+        "advice": "Check afternoon departures and closures after public holidays with the reserve first. End at the park if tours are off. Arrange a driver back downtown and allow 35–60 minutes."
+      },
+      {
+        "name": "Fountains and the Chipre ridge",
+        "total": "2–3 hours",
+        "lead": "For photographers. Start west of the centre in the afternoon, ride uphill and follow the ridge north.",
+        "visits": [
+          "Allow 25–35 minutes after lunch on the free paths around the teardrop plaza. If the jets are off, photograph the curves in the paving.",
+          "Allow 10–20 minutes by taxi uphill and 30–45 minutes for the valley in afternoon light. Street views are free. Tower entry costs extra.",
+          "Walk north along Avenida 12 de Octubre for 10–20 minutes. Spend 30–40 minutes before dusk framing the sculptures. Exterior views are free. Check gate access."
+        ],
+        "advice": "Check visibility before asking about last entry to the tower. Save the fare in fog. Stay back from slippery edges after rain."
+      },
+      {
+        "name": "A cableway hunt for families",
+        "total": "2½–4 hours",
+        "lead": "Look for clues to the old cableway in El Cable, then ride to the park for playtime.",
+        "visits": [
+          "Start on Avenida Santander in the morning. Spend 20 minutes spotting triangles under the station roof. Stay on the public pavement for free, outside university rooms.",
+          "Walk 5–10 minutes to the park. Spend 20–30 minutes finding crossed braces on the tower. Looking from ground level is free. No climbing.",
+          "Allow 15–30 minutes by taxi. Take 75–105 minutes before lunch to play and rest on free lawns away from cycling and motor tracks."
+        ],
+        "advice": "No park package is needed. Before packing swimwear, confirm pool hours, child requirements and fees. Stick to the lawns if unsure."
+      },
+      {
+        "name": "Market to coffee country",
+        "total": "6–8 hours",
+        "lead": "Trace produce back to the land. Travel from the market via Avenida Centenario, descend southwest to the farm and return to town.",
+        "visits": [
+          "Spend 45–60 minutes browsing seasonal fruit in the morning. No booking. Pay for purchases and ask before photographing vendors.",
+          "Allow 15–25 minutes by car. Around noon, spend 20 minutes at the rounded arches on Avenida Centenario. Use this free exterior stop to meet your driver before the descent.",
+          "After lunch allow 35–60 minutes by hired car to the farm meeting point. The shared paid coffee tour takes about 2½ hours, from processing to tasting."
+        ],
+        "advice": "Confirm the afternoon tour, language and final approach with the farm. Budget 45–75 minutes back to town. Without confirmation, stay in town and keep off private fields."
+      }
+    ],
+    "notes": [
+      "Try a weekday morning to avoid weekend crowds. In light rain start downtown. Shelter indoors during storms and save forest paths and ridges for clear weather.",
+      "Check passport and visa rules for your nationality. Save insurance details, bookings and your return address offline. Bring mobile data and a plug for type A/B sockets.",
+      "Carry small Colombian peso notes for markets and short rides. Ask before relying on cards. Have your accommodation call a taxi and agree on waiting charges. Secure your phone in markets. For emergencies call 123."
+    ],
+    "questions": [
+      [
+        "What fits into two hours?",
+        "Take route 1. All stops cluster around the square. Skip the ascent queue and view the cathedral from outside."
+      ],
+      [
+        "Can I visit the park every day?",
+        "The city has listed daily park access. Events can restrict individual areas. Check notices at the gate that day. Free lawn access does not guarantee the pool is open."
+      ],
+      [
+        "Can we go with children without a car?",
+        "Yes. Walk the first two stops of route 4. The old station is a historic building. Call a taxi for the park and check boot space for a stroller."
+      ],
+      [
+        "Can I fit both guided tours into one day?",
+        "Use separate days. Route 2 ends east of town and the farm lies southwest. Crossing town eats into check-in time for both tours."
+      ]
+    ]
+  },
+  "es": {
+    "title": "Mapa de Manizales del Bosque Popular El Prado a los cafetales",
+    "seo": "Mapa turístico de Manizales • Cinco rutas y el Bosque Popular El Prado",
+    "description": "Elige una ruta por Manizales con tiempos, traslados y reservas para el Bosque Popular El Prado, los miradores de Chipre y una finca de café.",
+    "area": "Caldas · Colombia",
+    "intro": "Para caminar sin tomar transporte, elige el centro histórico. Con niños, combina la antigua estación del cable con un traslado al parque. Consulta el recorrido de la tarde antes de ir al bosque o acuerda el regreso antes de bajar a la finca. En esta ciudad andina del interior, la ruta del agua enlaza fuentes y vistas desde Chipre. Elige una ruta por día.",
+    "index": "Paradas en orden",
+    "caption": "Norte arriba. Esquema por sectores sin escala. Busca cada número en las listas de abajo.",
+    "time": "Cuenta desde la primera parada. Los tiempos de visita y traslado son orientativos. El total incluye pausas y el regreso cuando se indica.",
+    "tips": "Antes de salir",
+    "faq": "Preguntas frecuentes",
+    "check": "Consulta horarios y reservas",
+    "nearby": "Guías de lugares cercanos",
+    "park": "Bosque Popular El Prado",
+    "routes": [
+      {
+        "name": "A pie por el centro histórico",
+        "total": "1½–2 horas",
+        "lead": "Para amantes de la arquitectura. Camina desde la Gobernación hacia la catedral. Los tres exteriores se ven gratis.",
+        "visits": [
+          "Empieza por la mañana en la carrera 21. Dedica 20 minutos a las hileras de ventanas desde la calle. Sin reserva.",
+          "Camina 5–10 minutos hasta la plaza pública. Dedica 25 minutos a buscar un ángulo desde el borde que reúna ambos edificios. Acceso libre.",
+          "Cruza la plaza en unos 5 minutos. Reserva 30–40 minutos antes de almorzar para observar las agujas. Exterior libre. Guarda silencio durante el culto."
+        ],
+        "advice": "Para subir al Corredor Polaco, consulta turnos, tarifa y escaleras y añade tiempo. Puedes recorrer las calles por tu cuenta."
+      },
+      {
+        "name": "Bosque de niebla al oriente",
+        "total": "7–9 horas",
+        "lead": "Para quienes disfrutan de la flora. Haz dos trayectos en vehículo desde el bosque del nororiente pasando por el parque hasta la vía al Magdalena.",
+        "visits": [
+          "Al abrir por la mañana, dedica 60–75 minutos a buscar bromelias en las zonas habilitadas. Entrada libre. Consulta aparte las actividades con cuerdas.",
+          "Calcula 25–45 minutos en taxi. A media mañana pasea 45–60 minutos por las zonas verdes públicas de acceso libre. Haz una pausa para almorzar.",
+          "Calcula 15–30 minutos en taxi y 2–3 horas para un recorrido de pago por la tarde. Elige uno que incluya el pabellón y fíjate en la cubierta de guadua."
+        ],
+        "advice": "Confirma con la reserva las salidas de la tarde y los cierres tras los festivos. Si no hay recorrido, termina en el parque. Acuerda la recogida y calcula 35–60 minutos al centro."
+      },
+      {
+        "name": "Fuentes y miradores de Chipre",
+        "total": "2–3 horas",
+        "lead": "Para tomar fotos. Sal por la tarde del borde occidental del centro, sube en vehículo y sigue la cresta hacia el norte.",
+        "visits": [
+          "Después de almorzar dedica 25–35 minutos a los caminos gratuitos de la plaza en forma de gota. Si las fuentes están apagadas, fotografía las curvas del suelo.",
+          "Sube en taxi en 10–20 minutos y dedica 30–45 minutos al valle con luz de tarde. La vista desde la calle es gratuita. La torre cobra entrada.",
+          "Camina 10–20 minutos al norte por la avenida 12 de Octubre. Dedica 30–40 minutos antes del anochecer a las siluetas de las esculturas. Vista exterior libre. Consulta el acceso al recinto."
+        ],
+        "advice": "Mira la visibilidad antes de consultar la última entrada a la torre. Con niebla ahorra el boleto. Después de la lluvia aléjate de los bordes resbaladizos."
+      },
+      {
+        "name": "En familia tras las huellas del cable",
+        "total": "2½–4 horas",
+        "lead": "Busquen pistas del antiguo cable en El Cable y vayan en vehículo al parque para jugar.",
+        "visits": [
+          "Empiecen por la mañana en la avenida Santander. Dediquen 20 minutos a buscar triángulos bajo el techo de la estación. Vista gratuita desde el andén, sin entrar en las aulas.",
+          "Caminen 5–10 minutos hasta el parque. Dediquen 20–30 minutos a localizar las diagonales cruzadas de la torre. Vista gratuita desde el suelo. No trepen.",
+          "Calculen 15–30 minutos en taxi. Antes del almuerzo dediquen 75–105 minutos a jugar y descansar en las zonas verdes gratuitas lejos de pistas de bicicletas y motos."
+        ],
+        "advice": "No hace falta comprar un paquete. Antes de llevar vestidos de baño consulten horarios de piscina, requisitos para menores y tarifas. Sin confirmación, elijan las zonas verdes."
+      },
+      {
+        "name": "De la plaza de mercado al cafetal",
+        "total": "6–8 horas",
+        "lead": "Para conocer el origen de los productos, sal del mercado por el sector de la avenida Centenario, baja al suroccidente hasta la finca y vuelve a la ciudad.",
+        "visits": [
+          "Dedica 45–60 minutos por la mañana a los puestos de fruta de temporada. Sin reserva. Paga lo que compres y pide permiso para retratar a los vendedores.",
+          "Calcula 15–25 minutos en vehículo. Cerca del mediodía dedica 20 minutos a los arcos sobre la avenida Centenario. El exterior es gratuito y sirve de encuentro con el conductor antes de bajar.",
+          "Tras almorzar calcula 35–60 minutos en vehículo contratado hasta el encuentro en la finca. El recorrido de café de pago dura unas dos horas y media e incluye procesamiento y degustación."
+        ],
+        "advice": "Confirma con la finca el turno de tarde, el idioma y el transporte del último tramo. Calcula 45–75 minutos de regreso. Sin confirmación, quédate en la ciudad y evita entrar en cultivos privados."
+      }
+    ],
+    "notes": [
+      "Elige una mañana entre semana para evitar la afluencia del fin de semana. Con llovizna empieza en el centro. Durante tormentas busca refugio bajo techo y deja el bosque y los miradores para cuando despeje.",
+      "Revisa los requisitos de pasaporte y visa según tu nacionalidad. Guarda sin conexión el seguro, las reservas y la dirección de regreso. Prepara datos móviles y un enchufe tipo A o B.",
+      "Lleva billetes pequeños en pesos colombianos para el mercado y trayectos cortos. Pregunta si reciben tarjeta. Pide taxi en el alojamiento y acuerda la espera. Guarda el celular en el mercado. En emergencias llama al 123."
+    ],
+    "questions": [
+      [
+        "¿Qué cabe en dos horas?",
+        "Elige la ruta 1. Todo queda alrededor de la plaza. Evita la fila del ascenso y observa la catedral desde fuera."
+      ],
+      [
+        "¿Puedo ir al Bosque Popular todos los días?",
+        "La Alcaldía ha anunciado apertura diaria. Los eventos pueden limitar algunas zonas. Consulta los avisos de entrada ese día. El acceso libre a las zonas verdes no garantiza que la piscina esté abierta."
+      ],
+      [
+        "¿Se puede ir con niños sin carro?",
+        "Sí. Caminen entre las dos primeras paradas de la ruta 4. La antigua estación es histórica. Pidan taxi al parque y comprueben si cabe el coche del bebé."
+      ],
+      [
+        "¿Puedo hacer ambas visitas guiadas en un día?",
+        "Mejor en días distintos. La ruta 2 termina al oriente y la finca queda al suroccidente. Cruzar la ciudad reduce el margen para llegar a cada encuentro."
+      ]
+    ]
+  }
+}

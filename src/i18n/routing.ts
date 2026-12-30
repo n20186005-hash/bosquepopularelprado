@@ -7,6 +7,7 @@ export const routing = defineRouting({
   localePrefix: 'always',
   pathnames: {
     '/': '/',
+    '/manizales-travel-map': '/manizales-travel-map',
     '/nearby': '/nearby',
     '/nearby/[slug]': '/nearby/[slug]',
     '/privacy-policy': '/privacy-policy',

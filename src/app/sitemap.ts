@@ -22,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  for (const path of ['/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)]) {
+  for (const path of ['/manizales-travel-map', '/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)]) {
     const languages = nearbyAlternates(path);
     for (const locale of locales) {
       sitemap.push({ url: languages[locale], alternates: { languages } });
