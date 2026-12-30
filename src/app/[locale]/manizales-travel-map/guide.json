@@ -1,5 +1,18 @@
 {
   "zh": {
+    "stay": {
+      "heading": "可选：在庄园住一晚",
+      "plan": "如果想在最后一站过夜，可以查询 Hacienda Venecia Main House & Coffee Lodge。平台列出的入住时间为 15:00–17:00，退房须在 11:00 前。进庄园的路线和最后一段接送请向庄园确认。",
+      "separate": "此入口用于预订住宿。约 2.5 小时的咖啡导览请通过下方庄园官方链接查询。普拉多公园仍可免费自助游览。",
+      "disclosure": "这是联盟链接。若您通过此链接预订，我们可能获得佣金。",
+      "action": "在 Trip.com 查询住宿价格",
+      "data": "此链接将带您前往 Trip.com，并附带联盟归因参数。平台可能处理您的 IP 地址、设备信息及 Cookie。预订后的付款按所选房价条款在站外处理。确认前，请核对可订房型、总价和取消条件。",
+      "sitePrivacy": "本站隐私政策",
+      "providerPrivacy": "Trip.com 隐私及 Cookie 政策",
+      "providerTerms": "Trip.com 条款",
+      "privacyUrl": "https://hk.trip.com/contents/service-guideline/privacy-policy.html?locale=zh_hk",
+      "termsUrl": "https://hk.trip.com/contents/service-guideline/terms.html?locale=zh-HK"
+    },
     "title": "马尼萨莱斯地图：从普拉多公园到咖啡山坡",
     "seo": "马尼萨莱斯旅行地图｜普拉多公园与五条主题路线",
     "description": "对照马尼萨莱斯地图挑一条路线，查阅普拉多公园、奇普雷观景台与咖啡庄园的接驳、停留和预约建议。",
@@ -95,6 +108,19 @@
     ]
   },
   "en": {
+    "stay": {
+      "heading": "Optional overnight stay at the farm",
+      "plan": "If you’d like to stay overnight at the final stop, look up Hacienda Venecia Main House & Coffee Lodge. The listing shows check-in from 15:00 to 17:00 and checkout before 11:00. Confirm access and transport for the final stretch with the farm.",
+      "separate": "This booking is for accommodation. For the 2½-hour coffee tour, use the farm’s official link below. Self-guided visits to Bosque Popular El Prado are free.",
+      "disclosure": "Affiliate link. We may earn a commission if you book through it.",
+      "action": "Check room prices on Trip.com",
+      "data": "This link takes you to Trip.com with affiliate attribution parameters. Trip.com may process your IP address and device information and use cookies. If you book, arrange payment outside this site according to the rate you choose. Check availability, the total price and the rate’s cancellation terms before confirming.",
+      "sitePrivacy": "This site’s privacy policy",
+      "providerPrivacy": "Trip.com privacy and cookies",
+      "providerTerms": "Trip.com terms",
+      "privacyUrl": "https://hk.trip.com/contents/service-guideline/privacy-policy.html?locale=en_hk",
+      "termsUrl": "https://hk.trip.com/contents/service-guideline/terms.html?locale=en-HK"
+    },
     "title": "Manizales map from Bosque Popular El Prado to coffee country",
     "seo": "Manizales travel map • Five routes around Bosque Popular El Prado",
     "description": "Choose a Manizales route with stop times, transfers and booking tips for Bosque Popular El Prado, the Chipre ridge and a coffee farm.",
@@ -190,6 +216,19 @@
     ]
   },
   "es": {
+    "stay": {
+      "heading": "Alojamiento opcional en la finca",
+      "plan": "Si quieres pasar la noche en la última parada, consulta Hacienda Venecia Main House & Coffee Lodge. La ficha indica entrada de 15:00 a 17:00 y salida antes de las 11:00. Confirma con la finca el acceso y el transporte del último tramo.",
+      "separate": "La reserva es de alojamiento. Para el recorrido de café de unas 2½ horas, consulta el enlace oficial de la finca que aparece más abajo. La visita por cuenta propia a Bosque Popular El Prado es gratuita.",
+      "disclosure": "Enlace de afiliado. Podemos recibir una comisión si reservas a través de este enlace.",
+      "action": "Ver precios de alojamiento en Trip.com",
+      "data": "El enlace abre Trip.com con parámetros de atribución. La plataforma puede tratar la dirección IP, información del dispositivo y cookies. Si reservas, gestiona el pago fuera de este sitio según la tarifa elegida. Antes de confirmar, revisa la disponibilidad, el precio total y las condiciones de cancelación de tu tarifa.",
+      "sitePrivacy": "Privacidad de este sitio",
+      "providerPrivacy": "Privacidad y cookies de Trip.com",
+      "providerTerms": "Condiciones de Trip.com",
+      "privacyUrl": "https://es.trip.com/contents/service-guideline/privacy-policy.html?locale=es_es",
+      "termsUrl": "https://es.trip.com/contents/service-guideline/terms.html?locale=es-ES"
+    },
     "title": "Mapa de Manizales del Bosque Popular El Prado a los cafetales",
     "seo": "Mapa turístico de Manizales • Cinco rutas y el Bosque Popular El Prado",
     "description": "Elige una ruta por Manizales con tiempos, traslados y reservas para el Bosque Popular El Prado, los miradores de Chipre y una finca de café.",

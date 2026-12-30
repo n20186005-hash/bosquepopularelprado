@@ -345,7 +345,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: December 2026",
     "sections": [
       {
         "heading": "1. Information We Collect",
@@ -357,7 +357,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "This site uses Google Maps for embedded maps and Unsplash for some images. These services have their own privacy policies. The site does not currently use Google Analytics or serve ads."
+        "content": "This site uses Google Maps for embedded maps and Unsplash for some images. These services have their own privacy policies. The site does not currently use Google Analytics or serve ads. The Manizales travel map includes an optional accommodation affiliate link that sends attribution parameters to Trip.com when followed. Trip.com may process your IP address and device information and use cookies. Booking and payment take place outside this site under the selected rate’s terms. Review the payment and cancellation conditions on Trip.com before booking."
       },
       {
         "heading": "4. Your Rights",
@@ -367,7 +367,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: December 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -375,7 +375,7 @@
       },
       {
         "heading": "2. Use of Content",
-        "content": "All content on this website is for informational purposes only. We are an independent third-party travel information website, not affiliated with any tourist attractions, government agencies, or commercial operators."
+        "content": "This independent travel guide provides visitor information. We may earn a commission on bookings through disclosed affiliate links. The booking provider and property handle the reservation, payment and any changes or cancellations under the terms of the selected rate."
       },
       {
         "heading": "3. Accuracy of Information",

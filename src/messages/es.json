@@ -345,7 +345,7 @@
   },
   "privacy": {
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: junio de 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Información que Recopilamos",
@@ -357,7 +357,7 @@
       },
       {
         "heading": "3. Servicios de Terceros",
-        "content": "Este sitio utiliza Google Maps para los mapas integrados y Unsplash para algunas imágenes. Estos servicios tienen sus propias políticas de privacidad. Actualmente, el sitio no utiliza Google Analytics ni muestra anuncios."
+        "content": "Este sitio utiliza Google Maps para los mapas integrados y Unsplash para algunas imágenes. Estos servicios tienen sus propias políticas de privacidad. Actualmente, el sitio no utiliza Google Analytics ni muestra anuncios. El mapa de Manizales incluye un enlace de afiliado para alojamiento opcional que envía parámetros de atribución a Trip.com al abrirlo. Trip.com puede tratar la dirección IP, información del dispositivo y cookies. La reserva y el pago se gestionan fuera de este sitio según la tarifa elegida. Antes de reservar, consulta en Trip.com las condiciones de pago y cancelación."
       },
       {
         "heading": "4. Sus Derechos",
@@ -367,7 +367,7 @@
   },
   "terms": {
     "title": "Términos de Servicio",
-    "lastUpdated": "Última actualización: junio de 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Aceptación de los Términos",
@@ -375,7 +375,7 @@
       },
       {
         "heading": "2. Uso del Contenido",
-        "content": "Todo el contenido de este sitio web es solo para fines informativos. Somos un sitio web independiente de información turística de terceros, no afiliado con ninguna atracción turística, agencia gubernamental u operador comercial."
+        "content": "Esta guía independiente ofrece información turística. Podemos recibir una comisión por las reservas hechas mediante enlaces identificados como enlaces de afiliado. La plataforma de reservas y el alojamiento gestionan la reserva, el pago y los cambios o cancelaciones según la tarifa elegida."
       },
       {
         "heading": "3. Exactitud de la Información",

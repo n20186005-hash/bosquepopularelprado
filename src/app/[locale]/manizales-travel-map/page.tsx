@@ -8,6 +8,7 @@ import content from './guide.json';
 import styles from './guide.module.css';
 
 type Props = { params: Promise<{ locale: Locale }> };
+const stayUrl = 'https://hk.trip.com/hotels/detail/?cityId=5385&hotelId=47662377&Allianceid=7974128&SID=339471490&trip_sub1=&trip_sub3=D22932723';
 const colors = ["#933c2c","#176349","#185e96","#663a88","#824810"];
 const stops = ["palacio-gobernacion","plaza-bolivar","catedral-manizales","yarumos","","recinto-del-pensamiento","parque-del-agua","torre-de-chipre","monumento-colonizadores","estacion-antigua-cable","torre-herveo","","plaza-de-mercado","plaza-de-toros","hacienda-venecia"];
 
@@ -26,6 +27,7 @@ export default async function TravelMap({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = content[locale];
+  const { stay } = t;
   const points = stops.map(slug => {
     const place = places.find(item => item.slug === slug);
     return { name: place ? place.name[locale] : t.park, href: '/' + locale + (slug ? '/nearby/' + slug : '') };
@@ -85,7 +87,27 @@ export default async function TravelMap({ params }: Props) {
           <ol start={i * 3 + 1}>
             {route.visits.map((visit,j) => {
               const point = points[i * 3 + j];
-              return <li key={visit}><a href={point.href}>{point.name}</a><p>{visit}</p></li>;
+              return <li key={visit}>
+                <a href={point.href}>{point.name}</a>
+                <p>{visit}</p>
+                {i === 4 && stops[i * 3 + j] === 'hacienda-venecia' && (
+                  <div className={styles.stay}>
+                    <h3>{stay.heading}</h3>
+                    <p>{stay.plan}</p>
+                    <p>{stay.separate}</p>
+                    <p id="stay-disclosure">{stay.disclosure}</p>
+                    <a className={styles.stayAction} href={stayUrl} rel="sponsored" aria-describedby="stay-disclosure">
+                      {stay.action}
+                    </a>
+                    <p>{stay.data}</p>
+                    <div className={styles.stayPolicies}>
+                      <a href={`/${locale}/privacy-policy`}>{stay.sitePrivacy}</a>
+                      <a href={stay.privacyUrl}>{stay.providerPrivacy}</a>
+                      <a href={stay.termsUrl}>{stay.providerTerms}</a>
+                    </div>
+                  </div>
+                )}
+              </li>;
             })}
           </ol>
           <p>{route.advice}</p>
